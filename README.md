@@ -8,7 +8,7 @@ Fine-tuned encoders (14M–184M) dominate zero-shot LLMs (1B–549B) on binary i
 
 ![Size vs F1 (n=100)](dotplot-n100.svg)
 
-*Active params on log scale — MoE active (solid) / total (hollow); Anthropic sizes `*` are Vertex TPS estimates. [Interactive version → `dotplot-n100-echarts.html`](dotplot-n100-echarts.html).*
+*Active params on log scale — MoE active (solid) / total (hollow); Anthropic sizes `*` are Vertex TPS estimates. [Interactive version → GitHub Pages](https://stevenewsted.github.io/idiomatic-semeval/dotplot-n100-echarts.html).*
 
 ## Dataset
 
