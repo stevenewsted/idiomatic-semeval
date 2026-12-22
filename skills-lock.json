@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "idiomaticity-detection-eval": {
+      "commit": "c247302c836de6438d746b45670990eb71691166",
+      "computedHash": "75b0b8d4901c7446b7019e4448e0f8ebe0cb52ff8687a13a73ecad4a47f1348f",
+      "skillPath": "skill-factory/output/idiomaticity-detection-eval/SKILL.md",
+      "source": "qhjqhj00/research-skills-pool",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

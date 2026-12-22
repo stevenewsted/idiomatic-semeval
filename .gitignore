@@ -1,0 +1,22 @@
+# Artifacts
+checkpoints/
+data/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+.env
+
+# Local secrets (never commit keys)
+.env.local
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+Thumbs.db

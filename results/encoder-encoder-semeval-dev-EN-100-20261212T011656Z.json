@@ -1,0 +1,815 @@
+{
+  "model": "encoder:encoder",
+  "dataset": "semeval-dev-EN-100",
+  "split": "dev",
+  "language": "EN",
+  "macro_f1": 0.6011396011396011,
+  "valid_rate": 1.0,
+  "n": 100,
+  "n_valid": 100,
+  "predictions": [
+    {
+      "id": "3652",
+      "mwe": "high life",
+      "context": "Are these interruptions of the good life a necessary condition of the high life?",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.738527774810791, -1.481427788734436]]"
+    },
+    {
+      "id": "11103",
+      "mwe": "high life",
+      "context": "But for Australian fashion designer Abby Kheir, there's no reason not to treat her employees to a taste of the high life all-year round.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.6005703210830688, -1.3616323471069336]]"
+    },
+    {
+      "id": "84346",
+      "mwe": "high life",
+      "context": "With that, I will be enjoying the pleasures of the high life knowing I earned money the hard way: Gambling with a bit of mega luck.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.8534915447235107, -1.4941978454589844]]"
+    },
+    {
+      "id": "56279",
+      "mwe": "high life",
+      "context": "Fendi offered swaddling, belted coats resembling dressing gowns over warm trousers, all in materials promising soft relaxation as much as the adventurous high life.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.8100717067718506, -1.5623431205749512]]"
+    },
+    {
+      "id": "17886",
+      "mwe": "high life",
+      "context": "Rick Ross and Diddy exemplify the high life, two bosses who are, by all counts, richer than they've ever been. Check out the picture below, and be sure to show some love to some hip-hop moguls in their natural habitat.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-0.1126241385936737, 0.28512516617774963]]"
+    },
+    {
+      "id": "60615",
+      "mwe": "high life",
+      "context": "Or request that Coloradans who live in zip codes where the average life expectancy is lower than average be given earlier vaccine access than those in high life expectancy zip codes.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-1.9017903804779053, 2.334892749786377]]"
+    },
+    {
+      "id": "23919",
+      "mwe": "high life",
+      "context": "Despite not receiving an inheritance, Eve Jobs is still living the high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.2083418369293213, -0.768257737159729]]"
+    },
+    {
+      "id": "6690",
+      "mwe": "high life",
+      "context": "He goes undercover in white makeup and finds that when white people are among their own, they pop free champagne and live the high life.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.2246177196502686, -1.976277470588684]]"
+    },
+    {
+      "id": "34199",
+      "mwe": "high life",
+      "context": "This is the story of \u201cMemo Fantasma\u201d or \u201cWill the Ghost,\u201d who started life in the Medell\u00edn Cartel, funded the bloody rise of a paramilitary army, and today lives the high life in Madrid.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.060567617416382, -1.8518404960632324]]"
+    },
+    {
+      "id": "49789",
+      "mwe": "high life",
+      "context": "But despite Jobs only leaving his wealth to his wife, his youngest daughter, Eve, still carved out her own path to success and is currently living the high life thanks to her hard work.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.0249478816986084, -1.7424334287643433]]"
+    },
+    {
+      "id": "43006",
+      "mwe": "high life",
+      "context": "Alpine creatures sieze the high life of summer before winter turns their home into a frozen fortress.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[0.6905099153518677, -0.2715578079223633]]"
+    },
+    {
+      "id": "27842",
+      "mwe": "high life",
+      "context": "Lingerie queen Aliza Reger tells how she got a taste for high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[0.23954050242900848, 0.008504720404744148]]"
+    },
+    {
+      "id": "59698",
+      "mwe": "high life",
+      "context": "At 18, I was earning tens of thousands a WEEK by working for Saudi royals': Lingerie queen Aliza Reger tells how she got a taste for high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.2425096035003662, -0.9669222831726074]]"
+    },
+    {
+      "id": "42940",
+      "mwe": "high life",
+      "context": "Concurrently with the appointment of Calamita as a director, World High Life said it has agreed with the vendors of Love Hemp that the settlement of the final deferred consideration of \u00a32mln will be satisfied by the issue of around 133mln shares in World High Life at a price of 1.5p each rather than in cash.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-1.180235743522644, 1.5780293941497803]]"
+    },
+    {
+      "id": "44336",
+      "mwe": "high life",
+      "context": "Andrew Male and Robert Payment, Executive Directors of World High Life, subscribed for 4,000,000 and 350,000 Subscription Shares, respectively.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2392189502716064, 2.673767328262329]]"
+    },
+    {
+      "id": "99875",
+      "mwe": "high life",
+      "context": "READ: World High Life\u2019s Love Hemp launches products across Holland & Barrett stores",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.1429715156555176, 2.4685237407684326]]"
+    },
+    {
+      "id": "49792",
+      "mwe": "high life",
+      "context": "Miller High Life / Molson Coors Beverage Company)",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2819759845733643, 2.6146066188812256]]"
+    },
+    {
+      "id": "36571",
+      "mwe": "high life",
+      "context": "Molson Coors Beverage Co., the beer maker better known for popular brands like Coors and Miller High Life, has a new candidate for a big-time brand.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.229538679122925, 2.519181966781616]]"
+    },
+    {
+      "id": "98667",
+      "mwe": "birth rate",
+      "context": "Alan Cooperman, Pew Forum associate director for research, said the results refuted claims made by some critics of Muslim immigration that high birth rates would make Muslims the majority in Europe within a few decades.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.230351448059082, 2.494309902191162]]"
+    },
+    {
+      "id": "55355",
+      "mwe": "birth rate",
+      "context": "The birth rate for women who are between 35 and 39 is up 2 percent over 2015, representing the highest rate since 1962.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2914552688598633, 2.613356828689575]]"
+    },
+    {
+      "id": "33165",
+      "mwe": "birth rate",
+      "context": "Previous reports have also shown that Uighur women were forcibly sterilized and given unwanted abortions as part of China's campaign to keep Muslim minorities' birth rate down.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.13681960105896, 2.4570467472076416]]"
+    },
+    {
+      "id": "10835",
+      "mwe": "birth rate",
+      "context": "Two large longitudinal studies demonstrate a significant correlation between birth rate and lunar phase with a slight increase in birth rate at full moon and a corresponding decrease at new moon.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2657296657562256, 2.5852854251861572]]"
+    },
+    {
+      "id": "61744",
+      "mwe": "birth rate",
+      "context": "Councillors at Coventry City Council this week were told after several years of expanding primary schools, things are now moving in the opposite direction due to lower birth rates.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.0090227127075195, 2.317133665084839]]"
+    },
+    {
+      "id": "2640",
+      "mwe": "birth rate",
+      "context": "But, if the birth rate for the entire U.S. population fell 20%, that would imply that the 2021 drop in the number of births could be over 500,000 \u2014 and possibly larger than the drop the Brookings analysts have predicted.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2525579929351807, 2.582629919052124]]"
+    },
+    {
+      "id": "98276",
+      "mwe": "birth rate",
+      "context": "Because of Canada\u2019s low birth rate and aging population, it is only through immigration that Canada\u2019s population has continued to see substantial increases, unlike its Group of Seven counterparts, where population growth is declining or even negative.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.258075475692749, 2.6189701557159424]]"
+    },
+    {
+      "id": "70802",
+      "mwe": "birth rate",
+      "context": "The government has been encouraging men in both the private and public sectors to take child care leave, but the practice is not widespread in Japan, a country with a declining birth rate.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.265235424041748, 2.6640660762786865]]"
+    },
+    {
+      "id": "6926",
+      "mwe": "birth rate",
+      "context": "The adolescent birth rate in Honduras is higher than the region's average and more than twice the global average, according to the United Nations Population Fund (UNFPA).",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.286226987838745, 2.59179425239563]]"
+    },
+    {
+      "id": "45970",
+      "mwe": "birth rate",
+      "context": "Use of contraceptives, tubal ligation and intrauterine devices resulted in a decrease in the birth rate from 1.6% in 2017 to 1% in 2018.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.196699857711792, 2.5224051475524902]]"
+    },
+    {
+      "id": "29489",
+      "mwe": "birth rate",
+      "context": "Taiwan's birth rate has been falling continuously since 2000, a period where wages have remained stubbornly stagnant.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2524564266204834, 2.5918705463409424]]"
+    },
+    {
+      "id": "85315",
+      "mwe": "birth rate",
+      "context": "The office relied on a 2008 report by the National Toxicology Program, a federal health agency, that said exposure to high doses of bisphenol A during pregnancy can reduce survival of newborns and affect their birth rate and early growth.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.342106819152832, 2.6698832511901855]]"
+    },
+    {
+      "id": "9093",
+      "mwe": "birth rate",
+      "context": "This wasn\u2019t just a phenomenon seen in the U.S. Francesca Luppi, Bruno Arpino, and Alessandro Rosina looked at the impact that the virus had had on birth rates in Italy, France, Germany, Spain and the UK.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.182111978530884, 2.4172093868255615]]"
+    },
+    {
+      "id": "85526",
+      "mwe": "birth rate",
+      "context": "Perlich expects a rebound in Utah's birth rate when this latest wave of young adults begin having children as the economy improves.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2243263721466064, 2.5972721576690674]]"
+    },
+    {
+      "id": "5376",
+      "mwe": "birth rate",
+      "context": "The bigger the economic fears, the bigger the impact on the birth rate,\u201d said Martin Bujard, deputy director at Germany\u2019s Federal Institute for Population Research.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.110921621322632, 2.3445615768432617]]"
+    },
+    {
+      "id": "98958",
+      "mwe": "home run",
+      "context": "Aaron held the record for 33 years until Barry Bonds passed him on Aug. 7, 2007, and although he is currently second on the career home runs list, behind Bonds' 762, the taint of the steroid era leaves Aaron in many people's minds as baseball's last legitimate home run champion.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.14962013065814972, -0.002860443899407983]]"
+    },
+    {
+      "id": "4167",
+      "mwe": "home run",
+      "context": "Aaron blasted 755 home runs in his amazing career that also contributed to the era's civil rights advances, President Joe Biden said.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.23573099076747894, -0.0624946691095829]]"
+    },
+    {
+      "id": "32511",
+      "mwe": "home run",
+      "context": "It was 1973, the country remained divided along racial lines, and Aaron, a Black player for the Atlanta Braves, was closing in on Babe Ruth\u2019s holy career record of 714 home runs.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.3748689889907837, -0.20484410226345062]]"
+    },
+    {
+      "id": "26230",
+      "mwe": "home run",
+      "context": "In 1959, Hank Aaron and Milwaukee Braves third baseman Eddie Mathews led the majors in home runs and batting average.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.411432147026062, 0.5341877937316895]]"
+    },
+    {
+      "id": "2771",
+      "mwe": "home run",
+      "context": "Even as a home run hitter, the young Aaron was often overshadowed by Mays, Stan Musial, Mickey Mantle and Roger Maris.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.2425594925880432, -0.01192997582256794]]"
+    },
+    {
+      "id": "81539",
+      "mwe": "home run",
+      "context": "Then Hank said: \u2018Who would have ever thought all those years ago that a black kid from Mobile, Alabama would break Babe Ruth\u2019s home run record and a Jewish kid from Milwaukee would become the Commissioner of Baseball?\u2019",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.314192533493042, -1.190692663192749]]"
+    },
+    {
+      "id": "20073",
+      "mwe": "home run",
+      "context": "During his pursuit of Babe Ruth's home run record, Aaron faced jeers from the crowds, hate mail and even death threats as White Americans were outraged that a Black man was breaking Ruth's record.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.4158604145050049, -1.3083863258361816]]"
+    },
+    {
+      "id": "31366",
+      "mwe": "home run",
+      "context": "Sure, he's remembered mostly for dethroning the Babe to become baseball's home run king on the way to 755, but don't forget about the .300 average, or the graceful way he fielded his position, or the deceiving speed he showed on the basepaths.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.6680934429168701, -0.4419108033180237]]"
+    },
+    {
+      "id": "16644",
+      "mwe": "home run",
+      "context": "It set out to award scholarships to 755 recipients, a number equal to Aaron\u2019s home run total, although that has since been far surpassed.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.2905784547328949, -0.05968553200364113]]"
+    },
+    {
+      "id": "62170",
+      "mwe": "home run",
+      "context": "He is the only player to hit at least 30 home runs in 15 seasons and is one of only four players to produce at least 17 seasons with 150 or more hits.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.6039808392524719, 0.8717522621154785]]"
+    },
+    {
+      "id": "87847",
+      "mwe": "home run",
+      "context": "He dealt with it all in the way he knew best, batting .362 with 22 home runs and 125 RBIs, earning the league\u2019s most valuable player award.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.0360872857272625, 0.25938475131988525]]"
+    },
+    {
+      "id": "15093",
+      "mwe": "home run",
+      "context": "That was the home run, which broke the record previously held by Yankees legend Babe Ruth.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.028263578191399574, 0.2167808562517166]]"
+    },
+    {
+      "id": "74020",
+      "mwe": "home run",
+      "context": "Because of the pressure and racial backlash, Aaron biographer Howard Bryant told National Public Radio the historic home run was \"not a happy moment at all.\"",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.2692108154296875, -1.0039541721343994]]"
+    },
+    {
+      "id": "28669",
+      "mwe": "home run",
+      "context": "By then 40, Aaron hit only 18 more home runs that season, then was traded to the Brewers, a struggling team in a Milwaukee market still soured by the Braves\u2019 move to Atlanta.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.11716985702514648, 0.2952018082141876]]"
+    },
+    {
+      "id": "61052",
+      "mwe": "public service",
+      "context": "She said the pandemic had shown \"what a vital public service role newspapers and media organisations play during a crisis like this\" and that it \"makes you feel good about what we do\".",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.265404224395752, 2.593317985534668]]"
+    },
+    {
+      "id": "91780",
+      "mwe": "public service",
+      "context": "She believes there are broad lessons from the sport grants program for the public service, starting with the need for consistency on administration of grants.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.2667829990386963, 2.5923235416412354]]"
+    },
+    {
+      "id": "33686",
+      "mwe": "public service",
+      "context": "He will also honour the government servants and districts for their outstanding performance in the field of public service and good governance.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.165639638900757, 2.52441143989563]]"
+    },
+    {
+      "id": "48451",
+      "mwe": "public service",
+      "context": "Public service is the backbone of local and state government.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.357434034347534, 2.6952731609344482]]"
+    },
+    {
+      "id": "22092",
+      "mwe": "public service",
+      "context": "I'm excited that this program will add to our ability to inspire students to consider public service and give them opportunities to change lives and benefit communities, both local and global.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.297034502029419, 2.6544785499572754]]"
+    },
+    {
+      "id": "79515",
+      "mwe": "public service",
+      "context": "This committee is where proposed legislation affecting public service our citizens rely on is vetted and shaped and I look forward to working on meaningful legislation that benefits Tennessee taxpayers.\u201d",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.3182244300842285, 2.640798330307007]]"
+    },
+    {
+      "id": "79693",
+      "mwe": "public service",
+      "context": "Unions and public service employers are currently working through multiple pay equity claims.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.363034725189209, 2.7372186183929443]]"
+    },
+    {
+      "id": "98132",
+      "mwe": "public service",
+      "context": "In February, 56 per cent of Australians trusted the public service in some way, six per cent strongly.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.287705421447754, 2.5818262100219727]]"
+    },
+    {
+      "id": "94256",
+      "mwe": "public service",
+      "context": "During the programme, Chief Minister Chouhan will provide certificates virtually to Niwari, Gwalior and Jhabua districts for best work in the field of public service.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.164715528488159, 2.545884847640991]]"
+    },
+    {
+      "id": "15112",
+      "mwe": "public service",
+      "context": "Odebunmi emphasised that the proposed Institute and upgrading of the centre to public service college would also reduce the cost incurred by the government on the examination process, as well as achieve professionalism and productivity in service delivery, noting that the state already has a facility in place.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.2713048458099365, 2.656430244445801]]"
+    },
+    {
+      "id": "21565",
+      "mwe": "public service",
+      "context": "The Department of Defense Medal for Distinguished Public Service is the highest honorary award bestowed by the US Department of Defense to national figures and political and military figures in foreign governments.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.1454250812530518, 2.41652512550354]]"
+    },
+    {
+      "id": "40868",
+      "mwe": "public service",
+      "context": "The Public Service Commission, which regulates the state\u2019s gas, electric, water and telephone utilities, has no way to ensure that utility companies comply with merger approval orders, which could call for credits to customers, donations to charities or other conditions, the General Assembly\u2019s Office of Legislative Audits said in a Jan. 15 report made public Thursday.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3496901988983154, 2.769981622695923]]"
+    },
+    {
+      "id": "75949",
+      "mwe": "public service",
+      "context": "Vermont has seen tremendous growth in interest in switching to clean heating sources and more efficient air conditioning\u201d noted Public Service Department Commissioner June Tierney.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2885794639587402, 2.701301336288452]]"
+    },
+    {
+      "id": "3465",
+      "mwe": "public service",
+      "context": "Barclays boosted their price target on shares of Public Service Enterprise Group from $59.00 to $65.00 and gave the company an \"equal weight\" rating in a research report on Wednesday, November 18th.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3187310695648193, 2.708927869796753]]"
+    },
+    {
+      "id": "40988",
+      "mwe": "public service",
+      "context": "The bill approved on Tuesday at one of the Wyoming Legislature\u2019s standing committee meetings asks the Public Service Commission to review the state's current net metering system to ensure utility rates stay fair for all Wyoming residents.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3494200706481934, 2.7860424518585205]]"
+    },
+    {
+      "id": "75570",
+      "mwe": "public service",
+      "context": "Georgia voters also voted to elect a member of the state Public Service Commission, which regulates energy and utility rates and issues.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.369684934616089, 2.715047836303711]]"
+    },
+    {
+      "id": "88881",
+      "mwe": "public service",
+      "context": "Positive changes brought about in the lives of the people following the implementation of Public Service Guarantee Act in the state, will also be outlined.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3353240489959717, 2.674283742904663]]"
+    },
+    {
+      "id": "49292",
+      "mwe": "public service",
+      "context": "Since 2007, Petrie has served as secretary and chief legal counsel for Wyoming\u2019s Public Service Commission.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2909364700317383, 2.5989201068878174]]"
+    },
+    {
+      "id": "52090",
+      "mwe": "travel guide",
+      "context": "Forbes Travel Guide is the only independent, global rating system for luxury hotels, restaurants and spas.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.458976984024048, 2.766472101211548]]"
+    },
+    {
+      "id": "93818",
+      "mwe": "travel guide",
+      "context": "Started as Mobil Travel Guide in 1958, the company created the first Five-Star rating system in the United States.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.442699670791626, 2.6901843547821045]]"
+    },
+    {
+      "id": "26095",
+      "mwe": "travel guide",
+      "context": "In November 2020, Sharecare debuted a strategic partnership with Forbes Travel Guide to empower the hospitality industry to mitigate the operational and health safety challenges introduced by the pandemic and restore confidence among guests and travel planners.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4220006465911865, 2.749690055847168]]"
+    },
+    {
+      "id": "10061",
+      "mwe": "travel guide",
+      "context": "Utah's five national parks, including Zion National Park, which is pictured here, is one of the reasons for Utah's three-star review in the Michelin Travel guide (Photo: Asif Islam, Shutterstock)",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.384155035018921, 2.6787028312683105]]"
+    },
+    {
+      "id": "77707",
+      "mwe": "travel guide",
+      "context": "This verification comes with an easily identifiable \u201cseal of approval\u201d \u2013 the Sharecare VERIFIED\u00ae with Forbes Travel Guide badge \u2013 based on a hotel\u2019s compliance with expert-validated best practices that minimize the risk and impact of COVID-19 and potential future public health events.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4427006244659424, 2.801457643508911]]"
+    },
+    {
+      "id": "90620",
+      "mwe": "travel guide",
+      "context": "The organization recently published its 2021 Oklahoma Travel Guide, State Parks & Outdoor Guide and revamped Oklahoma Motorcycle Guide.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.5073115825653076, 2.7986080646514893]]"
+    },
+    {
+      "id": "82313",
+      "mwe": "travel guide",
+      "context": "Several locations and attractions across the state \u2014 particularly those in the northeastern Oklahoma region, including the Owasso and Tulsa area \u2014 are highlighted in the new Travel Guide.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3814890384674072, 2.698655843734741]]"
+    },
+    {
+      "id": "31930",
+      "mwe": "travel guide",
+      "context": "To help travelers with their planning, Idaho Tourism is thrilled to announce the launch of the 2021 Official Idaho Travel Guide.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4213664531707764, 2.695997476577759]]"
+    },
+    {
+      "id": "13456",
+      "mwe": "travel guide",
+      "context": "The travel guide is packed with inspirational and informative Idaho gems to help travelers explore, plan and create their next Idaho adventure when the time is right to travel.\"",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.419264554977417, 2.6683502197265625]]"
+    },
+    {
+      "id": "91482",
+      "mwe": "travel guide",
+      "context": "The book was written to meet the demand for a quality motorcycle travel guide created by Colombias recent tourist boom.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.529512882232666, 2.789107084274292]]"
+    },
+    {
+      "id": "39629",
+      "mwe": "travel guide",
+      "context": "Even though other travel guides exist for Colombia and South America, this is the very first one that focuses specifically on adventure motorcycle travel.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4765443801879883, 2.7708070278167725]]"
+    },
+    {
+      "id": "89787",
+      "mwe": "travel guide",
+      "context": "This is My South is a travel guide for all things in the Southern United States, featuring accommodation reviews, restaurant recommendations, and activities for all ages and budgets.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3474619388580322, 2.5950734615325928]]"
+    },
+    {
+      "id": "78797",
+      "mwe": "travel guide",
+      "context": "Participants will then race to find answers on the Visit Idaho website and the digital version of the travel guide.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4214065074920654, 2.745539426803589]]"
+    },
+    {
+      "id": "15966",
+      "mwe": "travel guide",
+      "context": "They have a great selection of books about Georgian cuisine, wine and history, and some travel guides as well.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3979413509368896, 2.6729941368103027]]"
+    },
+    {
+      "id": "74277",
+      "mwe": "travel guide",
+      "context": "If you\u2019re planning your next getaway or looking for a bit of inspiration, here\u2019s a quick travel guide full of things you should know about Guadeloupe.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.3726918697357178, 2.648773431777954]]"
+    },
+    {
+      "id": "5483",
+      "mwe": "travel guide",
+      "context": "It's always a wonderful way to meet locals, other travelers, read travel guides, taste local snacks, etc.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4758875370025635, 2.7847745418548584]]"
+    },
+    {
+      "id": "45608",
+      "mwe": "travel guide",
+      "context": "This 64-page travel guide is full of information to whet the appetite, with vibrant photography and concise commentary about the culture, geography and wildlife.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.4040839672088623, 2.673823595046997]]"
+    },
+    {
+      "id": "69927",
+      "mwe": "swan song",
+      "context": "Another film, \"Swan Song,\" features Kier as a flamboyant hairdresser living in Ohio.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.094531774520874, 2.3068041801452637]]"
+    },
+    {
+      "id": "56248",
+      "mwe": "swan song",
+      "context": "Her upcoming works include Marvel's \"Shang-Chi and the Legend of the Ten Rings\", Disney's live-action remake of \"The Little Mermaid,\" a Netflix comedy with Sandra Oh, and the Apple TV+ movie \"Swan Song\" starring Mahershala Ali.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.084594488143921, 2.2358739376068115]]"
+    },
+    {
+      "id": "86806",
+      "mwe": "swan song",
+      "context": "Who will he start a program with and will it lead to his own swan song?",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.8456895351409912, 2.0196373462677]]"
+    },
+    {
+      "id": "48671",
+      "mwe": "swan song",
+      "context": "In what will be Sanchez\u2019s swan song in the promotion, the Ultimate Fighter 1 winner has billed the fight as a legend vs legend.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.6591229438781738, 1.913834571838379]]"
+    },
+    {
+      "id": "9138",
+      "mwe": "swan song",
+      "context": "And Episode 8 will be Sloane's swan song, which was most probably shot back in December 2020.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.9142158031463623, 2.198982000350952]]"
+    },
+    {
+      "id": "66417",
+      "mwe": "swan song",
+      "context": "Longtime quarterback Drew Brees has likely played the last game of a Hall of Fame career, although unfortunately for fans in the Big Easy, Brees\u2019 swan song was yet another disheartening playoff defeat, this time against the eventual champion Buccaneers in the Divisional Round.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.6555707454681396, -1.4988057613372803]]"
+    },
+    {
+      "id": "84974",
+      "mwe": "swan song",
+      "context": "Because of Manning, I was inspired to write \u201can open letter\u201d to our quarterback following the heartbreaking loss in Super Bowl 48, which brought me to Mile High Report and ultimately allowed me the opportunity to cover Super Bowl 50 - the game that turned out to be Manning\u2019s golden swan song.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.0029571056365967, -1.8761323690414429]]"
+    },
+    {
+      "id": "44825",
+      "mwe": "swan song",
+      "context": "Ever since the sudden retirement of Andrew Luck, the ongoing debate of what to do long term at West 56th Street has continued, and recently it reached an unnecessary crescendo with the swan song season of Philip Rivers, who wasn\u2019t the right guy to begin with as much as he was the best available veteran.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.144599199295044, 2.347445011138916]]"
+    },
+    {
+      "id": "1758",
+      "mwe": "swan song",
+      "context": "In fact his swan song was sandwiched between the two Deadpool movies, released in 2016 and 2018 respectively.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.231837272644043, 2.419273853302002]]"
+    },
+    {
+      "id": "55157",
+      "mwe": "swan song",
+      "context": "The potential swan song for one of the league's most prolific passers was an awkward record scratch of a performance: 19-of-34 passing, 134 yards, a touchdown and three killer interceptions, including one that essentially iced the game for the Buccaneers.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.6713581085205078, -1.5805461406707764]]"
+    },
+    {
+      "id": "64351",
+      "mwe": "swan song",
+      "context": "I guess they\u2019re meant to be Cadillac\u2019s swan song for internal combustion today.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.1948059797286987, 1.2800445556640625]]"
+    },
+    {
+      "id": "13933",
+      "mwe": "swan song",
+      "context": "Zen 3 is the AM4 swan song everyone wanted",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.96666419506073, 2.2114479541778564]]"
+    },
+    {
+      "id": "56922",
+      "mwe": "swan song",
+      "context": "Witten's swan song was far from a hit.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-2.029970407485962, 2.2452919483184814]]"
+    },
+    {
+      "id": "47572",
+      "mwe": "swan song",
+      "context": "Now worn, wise, and not lacking in horse meat \u2014 Overeem\u2019s swan song could be a title shot, or it could be a title shot that never comes.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.5813326835632324, 1.634507179260254]]"
+    },
+    {
+      "id": "83407",
+      "mwe": "banana republic",
+      "context": "\u201cIf this is a banana republic with a few very, very rich people and everyone else living in misery, that\u2019s a failure.\u201d",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.900932788848877, -1.7541477680206299]]"
+    },
+    {
+      "id": "60358",
+      "mwe": "banana republic",
+      "context": "Managers, who have the shelf life of banana republic dictators, hit bricks more than Padres hit baseballs.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-0.2671852111816406, 0.389414519071579]]"
+    },
+    {
+      "id": "92808",
+      "mwe": "banana republic",
+      "context": "In a banana republic, mob violence determines the exercise of power.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.1969051361083984, -2.0393807888031006]]"
+    },
+    {
+      "id": "20152",
+      "mwe": "banana republic",
+      "context": "That is an abomination, it makes us look like a banana republic.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.377842664718628, -2.1891908645629883]]"
+    }
+  ],
+  "checkpoint": "checkpoints/encoder",
+  "run_id": "20261212T011656Z",
+  "timestamp": "2026-12-12T01:16:58.548390+00:00"
+}

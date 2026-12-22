@@ -1,0 +1,610 @@
+{
+  "model": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+  "dataset": "semeval-train-EN-100",
+  "macro_f1": 0.058493589743589744,
+  "valid_rate": 0.98,
+  "n": 100,
+  "n_valid": 98,
+  "predictions": [
+    {
+      "id": "train_zero_shot.EN.168.1",
+      "mwe": "double dutch",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.2",
+      "mwe": "double dutch",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.3",
+      "mwe": "double dutch",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.4",
+      "mwe": "double dutch",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.5",
+      "mwe": "double dutch",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.6",
+      "mwe": "double dutch",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.168.7",
+      "mwe": "double dutch",
+      "gold": "i",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.168.8",
+      "mwe": "double dutch",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.168.9",
+      "mwe": "double dutch",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.124.1",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.2",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.3",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.4",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.5",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.6",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.7",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.8",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.9",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.10",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.11",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "INVALID"
+    },
+    {
+      "id": "train_zero_shot.EN.124.12",
+      "mwe": "night owl",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.13",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.124.14",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.124.15",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.16",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.17",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.124.18",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.124.19",
+      "mwe": "night owl",
+      "gold": "i",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.1",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.2",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.3",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.4",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.5",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.6",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.7",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.8",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.9",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.10",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.11",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.237.12",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.13",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.14",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.15",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.16",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.17",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.18",
+      "mwe": "blood bath",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.237.19",
+      "mwe": "blood bath",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.1",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.2",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.3",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.4",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.5",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.6",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.7",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.8",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.9",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.10",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.11",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.12",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.13",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.14",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.15",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.16",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.17",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.18",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.19",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.20",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.21",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.22",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.23",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.24",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "INVALID"
+    },
+    {
+      "id": "train_zero_shot.EN.96.25",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.26",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.27",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.28",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.29",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.30",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.96.31",
+      "mwe": "fresh water",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.1",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.2",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.3",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.4",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.5",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.6",
+      "mwe": "fine line",
+      "gold": "l",
+      "pred": "i"
+    },
+    {
+      "id": "train_zero_shot.EN.35.7",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.8",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.9",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.10",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.11",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.12",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.13",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.14",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.15",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.16",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.17",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.35.18",
+      "mwe": "fine line",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.39.1",
+      "mwe": "fall guy",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.39.2",
+      "mwe": "fall guy",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.39.3",
+      "mwe": "fall guy",
+      "gold": "i",
+      "pred": "l"
+    },
+    {
+      "id": "train_zero_shot.EN.39.4",
+      "mwe": "fall guy",
+      "gold": "i",
+      "pred": "l"
+    }
+  ]
+}

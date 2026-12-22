@@ -1,0 +1,175 @@
+{
+  "model": "encoder:encoder",
+  "dataset": "semeval-dev-EN-20",
+  "split": "dev",
+  "language": "EN",
+  "macro_f1": 0.3103448275862069,
+  "valid_rate": 1.0,
+  "n": 20,
+  "n_valid": 20,
+  "predictions": [
+    {
+      "id": "3652",
+      "mwe": "high life",
+      "context": "Are these interruptions of the good life a necessary condition of the high life?",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.738527774810791, -1.481427788734436]]"
+    },
+    {
+      "id": "11103",
+      "mwe": "high life",
+      "context": "But for Australian fashion designer Abby Kheir, there's no reason not to treat her employees to a taste of the high life all-year round.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.6005703210830688, -1.3616323471069336]]"
+    },
+    {
+      "id": "84346",
+      "mwe": "high life",
+      "context": "With that, I will be enjoying the pleasures of the high life knowing I earned money the hard way: Gambling with a bit of mega luck.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.8534915447235107, -1.4941978454589844]]"
+    },
+    {
+      "id": "56279",
+      "mwe": "high life",
+      "context": "Fendi offered swaddling, belted coats resembling dressing gowns over warm trousers, all in materials promising soft relaxation as much as the adventurous high life.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.8100717067718506, -1.5623431205749512]]"
+    },
+    {
+      "id": "17886",
+      "mwe": "high life",
+      "context": "Rick Ross and Diddy exemplify the high life, two bosses who are, by all counts, richer than they've ever been. Check out the picture below, and be sure to show some love to some hip-hop moguls in their natural habitat.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-0.1126241385936737, 0.28512516617774963]]"
+    },
+    {
+      "id": "60615",
+      "mwe": "high life",
+      "context": "Or request that Coloradans who live in zip codes where the average life expectancy is lower than average be given earlier vaccine access than those in high life expectancy zip codes.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-1.9017903804779053, 2.334892749786377]]"
+    },
+    {
+      "id": "23919",
+      "mwe": "high life",
+      "context": "Despite not receiving an inheritance, Eve Jobs is still living the high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.2083418369293213, -0.768257737159729]]"
+    },
+    {
+      "id": "6690",
+      "mwe": "high life",
+      "context": "He goes undercover in white makeup and finds that when white people are among their own, they pop free champagne and live the high life.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.2246177196502686, -1.976277470588684]]"
+    },
+    {
+      "id": "34199",
+      "mwe": "high life",
+      "context": "This is the story of \u201cMemo Fantasma\u201d or \u201cWill the Ghost,\u201d who started life in the Medell\u00edn Cartel, funded the bloody rise of a paramilitary army, and today lives the high life in Madrid.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.060567617416382, -1.8518404960632324]]"
+    },
+    {
+      "id": "49789",
+      "mwe": "high life",
+      "context": "But despite Jobs only leaving his wealth to his wife, his youngest daughter, Eve, still carved out her own path to success and is currently living the high life thanks to her hard work.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[2.0249478816986084, -1.7424334287643433]]"
+    },
+    {
+      "id": "43006",
+      "mwe": "high life",
+      "context": "Alpine creatures sieze the high life of summer before winter turns their home into a frozen fortress.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[0.6905099153518677, -0.2715578079223633]]"
+    },
+    {
+      "id": "27842",
+      "mwe": "high life",
+      "context": "Lingerie queen Aliza Reger tells how she got a taste for high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[0.23954050242900848, 0.008504720404744148]]"
+    },
+    {
+      "id": "59698",
+      "mwe": "high life",
+      "context": "At 18, I was earning tens of thousands a WEEK by working for Saudi royals': Lingerie queen Aliza Reger tells how she got a taste for high life",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[1.2425096035003662, -0.9669222831726074]]"
+    },
+    {
+      "id": "42940",
+      "mwe": "high life",
+      "context": "Concurrently with the appointment of Calamita as a director, World High Life said it has agreed with the vendors of Love Hemp that the settlement of the final deferred consideration of \u00a32mln will be satisfied by the issue of around 133mln shares in World High Life at a price of 1.5p each rather than in cash.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-1.180235743522644, 1.5780293941497803]]"
+    },
+    {
+      "id": "44336",
+      "mwe": "high life",
+      "context": "Andrew Male and Robert Payment, Executive Directors of World High Life, subscribed for 4,000,000 and 350,000 Subscription Shares, respectively.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2392189502716064, 2.673767328262329]]"
+    },
+    {
+      "id": "99875",
+      "mwe": "high life",
+      "context": "READ: World High Life\u2019s Love Hemp launches products across Holland & Barrett stores",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.1429715156555176, 2.4685237407684326]]"
+    },
+    {
+      "id": "49792",
+      "mwe": "high life",
+      "context": "Miller High Life / Molson Coors Beverage Company)",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2819759845733643, 2.6146066188812256]]"
+    },
+    {
+      "id": "36571",
+      "mwe": "high life",
+      "context": "Molson Coors Beverage Co., the beer maker better known for popular brands like Coors and Miller High Life, has a new candidate for a big-time brand.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.229538679122925, 2.519181966781616]]"
+    },
+    {
+      "id": "98667",
+      "mwe": "birth rate",
+      "context": "Alan Cooperman, Pew Forum associate director for research, said the results refuted claims made by some critics of Muslim immigration that high birth rates would make Muslims the majority in Europe within a few decades.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.230351448059082, 2.494309902191162]]"
+    },
+    {
+      "id": "55355",
+      "mwe": "birth rate",
+      "context": "The birth rate for women who are between 35 and 39 is up 2 percent over 2015, representing the highest rate since 1962.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-2.2914552688598633, 2.613356828689575]]"
+    }
+  ],
+  "checkpoint": "checkpoints/encoder",
+  "run_id": "20261212T011701Z",
+  "timestamp": "2026-12-12T01:17:02.085972+00:00"
+}

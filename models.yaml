@@ -1,0 +1,49 @@
+# Models for idiomaticity detection — EnMaaS + LM Studio (local, http://localhost:1234/v1) + encoder
+# provider: enmaas | lmstudio | encoder
+# 2026-12-11: pruned EnMaaS claude-* seeds — gateway no longer serves them; see ~/projects/MODELS.md
+
+models:
+- id: encoder:encoder
+  name: BERT baseline (checkpoints/encoder)
+  provider: encoder
+  enabled: false
+- id: rits/thinkingmachines/Inkling-2-Small
+  name: Inkling 2 Small (EnMaaS)
+  provider: enmaas
+  enabled: true
+- id: rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4
+  name: Muse Spark (EnMaaS)
+  provider: enmaas
+  enabled: false
+- id: rits/zai-org/glm-5-3
+  name: GLM 5.3 (EnMaaS)
+  provider: enmaas
+  enabled: false
+- id: llama-3.2-1b-instruct
+  name: Llama 3.2 1B Instruct (GGUF Q8, local)
+  provider: lmstudio
+  enabled: true
+- id: llama-3.2-3b-instruct
+  name: Llama 3.2 3B Instruct (GGUF Q4, local)
+  provider: lmstudio
+  enabled: true
+- id: ornith-1.5-35b-a3b
+  name: Ornith 1.5 35B A3B Q4 (local)
+  provider: lmstudio
+  enabled: true
+- id: qwen/qwen3.8-27b
+  name: Qwen3 27B (MLX 4bit, local)
+  provider: lmstudio
+  enabled: true
+- id: qwen/qwen3-coder-30b
+  name: Qwen3 Coder 30B A3B (MLX 4bit, local)
+  provider: lmstudio
+  enabled: true
+- id: meta/muse-glimmer
+  name: Muse Glimmer 30B (local)
+  provider: lmstudio
+  enabled: false
+- id: prism-ml/bonsai-27b
+  name: Bonsai 27B Ternary 2bit (local)
+  provider: lmstudio
+  enabled: false

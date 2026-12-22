@@ -1,0 +1,54 @@
+{
+  "model": "llama-3.2-1b-instruct",
+  "dataset": "semeval-train-EN-4",
+  "macro_f1": 0.5,
+  "macro_f1_lenient": 0.5,
+  "valid_rate": 1.0,
+  "valid_rate_lenient": 1.0,
+  "n": 4,
+  "n_valid": 4,
+  "predictions": [
+    {
+      "id": "train_zero_shot.EN.168.1",
+      "mwe": "double dutch",
+      "context": "There are several theories behind the origin of the term \u201cDouble Dutch.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: There are several theories behind the origin of the term \u201cDouble Dutch.\u201d. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "stop"
+    },
+    {
+      "id": "train_zero_shot.EN.168.2",
+      "mwe": "double dutch",
+      "context": "Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "stop"
+    },
+    {
+      "id": "train_zero_shot.EN.168.3",
+      "mwe": "double dutch",
+      "context": "Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "stop"
+    },
+    {
+      "id": "train_zero_shot.EN.168.4",
+      "mwe": "double dutch",
+      "context": "Turns out that these people were speaking double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Turns out that these people were speaking double Dutch.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "stop"
+    }
+  ],
+  "language": "EN",
+  "provider": "lmstudio"
+}

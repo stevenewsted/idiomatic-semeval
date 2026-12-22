@@ -1,0 +1,214 @@
+{
+  "model": "claude-haiku-4-5",
+  "dataset": "semeval-train-EN-20",
+  "macro_f1": 0.2,
+  "macro_f1_lenient": 0.2,
+  "valid_rate": 1.0,
+  "valid_rate_lenient": 1.0,
+  "n": 20,
+  "n_valid": 20,
+  "predictions": [
+    {
+      "id": "train_zero_shot.EN.168.1",
+      "mwe": "double dutch",
+      "context": "There are several theories behind the origin of the term \u201cDouble Dutch.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: This inspired others to jump ropes as a leisure activity and the exercise was passed down from generation to generation until it traveled to America in the 1600s with the children of Dutch settlers. There are several theories behind the origin of the term \u201cDouble Dutch.\u201d The most popular theory states that \u201cDouble Dutch\u201d translates into \u201cgibberish\u201d or a \u201cstrange kind of talking.\u201d. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.2",
+      "mwe": "double dutch",
+      "context": "Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: In the age of chivalry a man paid for the woman's dinner and to 'go Dutch' was to do it how 'they' did it: incorrectly. Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak. There are many phrases that include the word: 'Dutch', such as Dutch uncle and Dutch courage.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.3",
+      "mwe": "double dutch",
+      "context": "Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: To her eternal credit, she kept both India and Pakistan as our friends during and after the 1971 Indo Pakistan war. Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch. We need to exclude from that list the late Mr Lakshman Kadirgamar, a skilled and highly competent Foreign Minister.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.4",
+      "mwe": "double dutch",
+      "context": "Turns out that these people were speaking double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: While pharmaceutical companies were researching and developing the vaccines, they promised that this was a people\u2019s vaccine and it would be distributed equitably. Turns out that these people were speaking double Dutch. So why aren\u2019t Big Macs sold all over the world, especially in countries like ours?. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.5",
+      "mwe": "double dutch",
+      "context": "Is Flemish premier talking double Dutch?",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Coronavirus in Europe   * Brexit   * Brussels Playbook   * London Playbook Is Flemish premier talking double Dutch? Three months before the Belgians take over the EU presidency the omens for a truce between the country's Francophone Walloons and the Dutch-speaking Flemish are not looking good.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.6",
+      "mwe": "double dutch",
+      "context": "Another nice thing about Double Dutch is that they are an independent business run by a husband and wife team, offering something a bit different to locals and visitors alike.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: We came out feeling entirely stuffed, and welcomed the walk home, but we'd had an indulgent time, watching the world go by whiled away in a cosy and friendly little nook. Another nice thing about Double Dutch is that they are an independent business run by a husband and wife team, offering something a bit different to locals and visitors alike. On our visit the staff were very helpful and attentive throughout and service was reasonably quick, doubly impressive when you consider how busy the place was.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.7",
+      "mwe": "double dutch",
+      "context": "Since settlers from other areas of the world could not understand the songs, they labeled the activity \u201cDouble Dutch.\u201d",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Dutch children would usually chant a singing rhyme while jumping their two ropes. Since settlers from other areas of the world could not understand the songs, they labeled the activity \u201cDouble Dutch.\u201d The Double Dutch game remained a favorite sidewalk activity of New York children for centuries.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.8",
+      "mwe": "double dutch",
+      "context": "At 6,400gns, Auldhouseburn sold another by the same sire, and again in lamb to Double Dutch, to Northern Irish buyer, J. Cubbitt of Ballymena.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: In lamb with a single to Bellefield Double Dutch, this daughter of Rhaeadr Best of the Best sold at 8,000gns to the Ettrick flock of Gordon Gray. At 6,400gns, Auldhouseburn sold another by the same sire, and again in lamb to Double Dutch, to Northern Irish buyer, J. Cubbitt of Ballymena. The remainder of the Auldhouseburn pen of gimmers will also be crossing the Irish Sea to T. Kenny, Ballinasloe, Galway at 4,000gns and to B. Farrell, Oberstown, County Meath at 3,600gns.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.9",
+      "mwe": "double dutch",
+      "context": "Double Dutch hasn't committed murder in almost 20 years but Valentine's Day is coming and he feels that it's time to play cupid.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: In the second of Nigel Bird's darkly humorous Rat Pack books, published by Down & Out, a killer is coming out of retirement. Double Dutch hasn't committed murder in almost 20 years but Valentine's Day is coming and he feels that it's time to play cupid. When his victim is found, DI Wilson and his police colleagues must hunt down a killer they thought had disappeared years ago.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.1",
+      "mwe": "night owl",
+      "context": "The White House job was well compensated \u2014 former chief ushers say salaries run in the $200,000 range \u2014 but the days are long, particularly if the president is an early riser or a night owl; Mr. Trump was both.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: The job has traditionally been nonpolitical, but Mrs. Trump\u2019s decision to hire a Trump Organization employee added partisanship to the role, even though Mr. Harleth tried to frame his work there as one stop in a long career in the hospitality industry. The White House job was well compensated \u2014 former chief ushers say salaries run in the $200,000 range \u2014 but the days are long, particularly if the president is an early riser or a night owl; Mr. Trump was both. Mr. Biden is not a morning person, people familiar with his schedule say.). Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.2",
+      "mwe": "night owl",
+      "context": "I didn't have to do that very often, thank God, but when it was my turn to lay out pages, I would either have to get up before dawn to get the Sports section done (a horrible fate for a night owl like myself) or stay at the office until 2 or 3 a.m. working on the next day's Sports section.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: I remember when we members of the Sports Department were responsible for designing the sports pages for each day's paper. I didn't have to do that very often, thank God, but when it was my turn to lay out pages, I would either have to get up before dawn to get the Sports section done (a horrible fate for a night owl like myself) or stay at the office until 2 or 3 a.m. working on the next day's Sports section. Either way, I don't miss those days.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.3",
+      "mwe": "night owl",
+      "context": "Bonus features such as achievements and a dark mode for the night owl mobile gamers are also included should you need them.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: But if you'd prefer trying your hand at some custom content, Make a Square also features a custom level designer where you can create your own stages from scratch and then send it to other users to play and rate. Bonus features such as achievements and a dark mode for the night owl mobile gamers are also included should you need them. You can download Make a Square from the iOS App Store and Google Play for Android.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.4",
+      "mwe": "night owl",
+      "context": "The researchers said experience shows \"night owl\" patients with depression are less likely to recover and are more likely to commit suicide.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: The other is the direct effect of the bright light therapy to the biological mechanism of depression, for example, affecting the brain stem nucleus, changing their serotonin balance,\" he said. The researchers said experience shows \"night owl\" patients with depression are less likely to recover and are more likely to commit suicide. They said the bright light therapy can assist medication in treating these patients.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.5",
+      "mwe": "night owl",
+      "context": "They looked at nine \"early birds\" and nine \"night owls,\" who were classified as such based on a questionnaire.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Researchers tested participants' leg muscle strength at various points in the day. They looked at nine \"early birds\" and nine \"night owls,\" who were classified as such based on a questionnaire. Surprisingly, morning people's strength tends to remain constant throughout the day, but night owls have peak performance in the evening, said researchers from the University of Alberta in Canada.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.6",
+      "mwe": "night owl",
+      "context": "Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Some people who appear to have insomnia are biologically night owls, one expert says. Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\" A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.7",
+      "mwe": "night owl",
+      "context": "Whether you're a night owl or early bird, though, try to make sure you're not diving right onto your phone.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Heading outside (even just for a couple of minutes) or doing mundane things like brushing your teeth and making the bed can help your mind accept the fact that yes, alas, you are awake now. Whether you're a night owl or early bird, though, try to make sure you're not diving right onto your phone. Your morning will start calmer if you don't dive right into work emails and scrolling.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.8",
+      "mwe": "night owl",
+      "context": "A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\" A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance. Researchers tested participants' leg muscle strength at various points in the day.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.9",
+      "mwe": "night owl",
+      "context": "It's very difficult for a night owl to become a morning person, Collop said.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Their body clock is separate from what their work clock is supposed to be,\" Collop said. It's very difficult for a night owl to become a morning person, Collop said. At a sleep clinic such as the one at Johns Hopkins, people seeking to change their habits may be asked to sit in front of a very bright light early in the morning and to take melatonin to help them sleep earlier.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.10",
+      "mwe": "night owl",
+      "context": "Their biological clocks shifted into \u201cnight owl\u201d gear, and their activity and homework demands rose, just as my husband and I sunk into middle age.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: It would have been terrific if getting them to hit the sack as teenagers were as easy, but\u2026.no such luck. Their biological clocks shifted into \u201cnight owl\u201d gear, and their activity and homework demands rose, just as my husband and I sunk into middle age. Consequently, we wrestled with our closing eyelids by 10 p.m. while they were raring to go until at least midnight.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.11",
+      "mwe": "night owl",
+      "context": "He has always been a night owl and I have always been an early morning person.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: I explain that a cicada is a locust, while circadian refers to patterns of sleep and wakefulness in relationship to light and darkness. He has always been a night owl and I have always been an early morning person. If the day comes that I am not up by 5, I am probably seriously ill. Or \u2014 as I recently read in someone\u2019s obituary \u2014 \u201cnot able to do lunch.\u201d. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    }
+  ],
+  "language": "EN",
+  "provider": "enmaas"
+}

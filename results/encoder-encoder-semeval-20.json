@@ -1,0 +1,171 @@
+{
+  "model": "encoder:encoder",
+  "dataset": "semeval-train-EN-20",
+  "macro_f1": 0.84375,
+  "valid_rate": 1.0,
+  "n": 20,
+  "n_valid": 20,
+  "predictions": [
+    {
+      "id": "train_zero_shot.EN.168.1",
+      "mwe": "double dutch",
+      "context": "There are several theories behind the origin of the term \u201cDouble Dutch.\u201d",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.056652307510376, -1.0221035480499268]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.2",
+      "mwe": "double dutch",
+      "context": "Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.6153711080551147, -0.43714582920074463]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.3",
+      "mwe": "double dutch",
+      "context": "Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.7368922233581543, -1.5307923555374146]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.4",
+      "mwe": "double dutch",
+      "context": "Turns out that these people were speaking double Dutch.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.072921633720398, -0.8965803384780884]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.5",
+      "mwe": "double dutch",
+      "context": "Is Flemish premier talking double Dutch?",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[0.5344341397285461, -0.4414710998535156]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.6",
+      "mwe": "double dutch",
+      "context": "Another nice thing about Double Dutch is that they are an independent business run by a husband and wife team, offering something a bit different to locals and visitors alike.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-1.652813196182251, 1.6994704008102417]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.7",
+      "mwe": "double dutch",
+      "context": "Since settlers from other areas of the world could not understand the songs, they labeled the activity \u201cDouble Dutch.\u201d",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-0.5668298602104187, 0.5349770188331604]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.8",
+      "mwe": "double dutch",
+      "context": "At 6,400gns, Auldhouseburn sold another by the same sire, and again in lamb to Double Dutch, to Northern Irish buyer, J. Cubbitt of Ballymena.",
+      "gold": "i",
+      "pred": "i",
+      "raw": "logits=[[-0.7251299619674683, 0.7414088249206543]]"
+    },
+    {
+      "id": "train_zero_shot.EN.168.9",
+      "mwe": "double dutch",
+      "context": "Double Dutch hasn't committed murder in almost 20 years but Valentine's Day is coming and he feels that it's time to play cupid.",
+      "gold": "i",
+      "pred": "l",
+      "raw": "logits=[[0.28041872382164, -0.3450111448764801]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.1",
+      "mwe": "night owl",
+      "context": "The White House job was well compensated \u2014 former chief ushers say salaries run in the $200,000 range \u2014 but the days are long, particularly if the president is an early riser or a night owl; Mr. Trump was both.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.4163506031036377, -2.21877121925354]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.2",
+      "mwe": "night owl",
+      "context": "I didn't have to do that very often, thank God, but when it was my turn to lay out pages, I would either have to get up before dawn to get the Sports section done (a horrible fate for a night owl like myself) or stay at the office until 2 or 3 a.m. working on the next day's Sports section.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.0279433727264404, -1.8262025117874146]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.3",
+      "mwe": "night owl",
+      "context": "Bonus features such as achievements and a dark mode for the night owl mobile gamers are also included should you need them.",
+      "gold": "l",
+      "pred": "i",
+      "raw": "logits=[[-1.6415038108825684, 1.982835054397583]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.4",
+      "mwe": "night owl",
+      "context": "The researchers said experience shows \"night owl\" patients with depression are less likely to recover and are more likely to commit suicide.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.106501340866089, -1.8864452838897705]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.5",
+      "mwe": "night owl",
+      "context": "They looked at nine \"early birds\" and nine \"night owls,\" who were classified as such based on a questionnaire.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.468483567237854, -1.2234044075012207]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.6",
+      "mwe": "night owl",
+      "context": "Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\"",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.9427651166915894, -1.732217788696289]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.7",
+      "mwe": "night owl",
+      "context": "Whether you're a night owl or early bird, though, try to make sure you're not diving right onto your phone.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.2031643390655518, -1.976610541343689]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.8",
+      "mwe": "night owl",
+      "context": "A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.043632745742798, -1.8371562957763672]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.9",
+      "mwe": "night owl",
+      "context": "It's very difficult for a night owl to become a morning person, Collop said.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.0024302005767822, -1.8552184104919434]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.10",
+      "mwe": "night owl",
+      "context": "Their biological clocks shifted into \u201cnight owl\u201d gear, and their activity and homework demands rose, just as my husband and I sunk into middle age.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[1.863004207611084, -1.6287217140197754]]"
+    },
+    {
+      "id": "train_zero_shot.EN.124.11",
+      "mwe": "night owl",
+      "context": "He has always been a night owl and I have always been an early morning person.",
+      "gold": "l",
+      "pred": "l",
+      "raw": "logits=[[2.2239270210266113, -2.0298757553100586]]"
+    }
+  ],
+  "checkpoint": "checkpoints/encoder"
+}

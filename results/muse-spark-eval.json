@@ -1,0 +1,150 @@
+{
+  "model": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+  "dataset": "synthetic-mini-20 (SemEval/MAGPIE patterns)",
+  "macro_f1": 0.9,
+  "valid_rate": 1.0,
+  "n": 20,
+  "n_valid": 20,
+  "predictions": [
+    {
+      "pie": "break the ice",
+      "context": "He told a joke to break the ice at the start of the meeting.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: break the ice. Context: He told a joke to break the ice at the start of the meeting.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "break the ice",
+      "context": "We had to break the ice on the lake to fish.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: break the ice. Context: We had to break the ice on the lake to fish.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "spill the beans",
+      "context": "She spilled the beans about the surprise party.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: spill the beans. Context: She spilled the beans about the surprise party.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "spill the beans",
+      "context": "He spilled the beans from the bag onto the floor.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: spill the beans. Context: He spilled the beans from the bag onto the floor.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "hit the road",
+      "context": "We should hit the road early to avoid traffic.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: hit the road. Context: We should hit the road early to avoid traffic.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "hit the road",
+      "context": "The car hit the road debris and swerved.",
+      "gold": "l",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: hit the road. Context: The car hit the road debris and swerved.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "piece of cake",
+      "context": "The exam was a piece of cake.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: piece of cake. Context: The exam was a piece of cake.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "piece of cake",
+      "context": "She offered me a piece of cake from the bakery.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: piece of cake. Context: She offered me a piece of cake from the bakery.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "under the weather",
+      "context": "I'm feeling a bit under the weather today.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: under the weather. Context: I'm feeling a bit under the weather today.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "under the weather",
+      "context": "The drone flew under the weather front.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: under the weather. Context: The drone flew under the weather front.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "cost an arm and a leg",
+      "context": "That handbag cost an arm and a leg.",
+      "gold": "i",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: cost an arm and a leg. Context: That handbag cost an arm and a leg.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "cost an arm and a leg",
+      "context": "The accident cost an arm and a leg injury to treat.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: cost an arm and a leg. Context: The accident cost an arm and a leg injury to treat.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "let the cat out of the bag",
+      "context": "He let the cat out of the bag about their engagement.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: let the cat out of the bag. Context: He let the cat out of the bag about their engagement.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "let the cat out of the bag",
+      "context": "She let the cat out of the bag to feed it.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: let the cat out of the bag. Context: She let the cat out of the bag to feed it.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "pull someone's leg",
+      "context": "I was just pulling your leg, don't worry.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: pull someone's leg. Context: I was just pulling your leg, don't worry.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "pull someone's leg",
+      "context": "He had to pull the child's leg to free it from the fence.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: pull someone's leg. Context: He had to pull the child's leg to free it from the fence.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "once in a blue moon",
+      "context": "We meet once in a blue moon these days.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: once in a blue moon. Context: We meet once in a blue moon these days.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "once in a blue moon",
+      "context": "The eclipse occurs once in a blue moon cycle.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: once in a blue moon. Context: The eclipse occurs once in a blue moon cycle.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "bite the bullet",
+      "context": "I'll bite the bullet and do the presentation.",
+      "gold": "i",
+      "pred": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: bite the bullet. Context: I'll bite the bullet and do the presentation.. Only return one letter (i or l)."
+    },
+    {
+      "pie": "bite the bullet",
+      "context": "He had to bite the bullet casing to check its authenticity.",
+      "gold": "l",
+      "pred": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: bite the bullet. Context: He had to bite the bullet casing to check its authenticity.. Only return one letter (i or l)."
+    }
+  ]
+}

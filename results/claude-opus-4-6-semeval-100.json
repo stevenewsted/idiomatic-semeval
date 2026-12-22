@@ -1,0 +1,1014 @@
+{
+  "model": "claude-opus-4-6",
+  "dataset": "semeval-train-EN-100",
+  "macro_f1": 0.06916224602141928,
+  "macro_f1_lenient": 0.06916224602141928,
+  "valid_rate": 1.0,
+  "valid_rate_lenient": 1.0,
+  "n": 100,
+  "n_valid": 100,
+  "predictions": [
+    {
+      "id": "train_zero_shot.EN.168.1",
+      "mwe": "double dutch",
+      "context": "There are several theories behind the origin of the term \u201cDouble Dutch.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: There are several theories behind the origin of the term \u201cDouble Dutch.\u201d. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.2",
+      "mwe": "double dutch",
+      "context": "Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Double Dutch also derives from the same era, Dutch seeming a strange and convoluted language hence Double Dutch meaning indescernible, mad and generally all round not on foreign speak.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.3",
+      "mwe": "double dutch",
+      "context": "Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Since 1977 we have had a plethora of Foreign Ministers, to whom the subject of foreign affairs was double Dutch.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.4",
+      "mwe": "double dutch",
+      "context": "Turns out that these people were speaking double Dutch.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Turns out that these people were speaking double Dutch.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.5",
+      "mwe": "double dutch",
+      "context": "Is Flemish premier talking double Dutch?",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Is Flemish premier talking double Dutch?. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.6",
+      "mwe": "double dutch",
+      "context": "Another nice thing about Double Dutch is that they are an independent business run by a husband and wife team, offering something a bit different to locals and visitors alike.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Another nice thing about Double Dutch is that they are an independent business run by a husband and wife team, offering something a bit different to locals and visitors alike.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.7",
+      "mwe": "double dutch",
+      "context": "Since settlers from other areas of the world could not understand the songs, they labeled the activity \u201cDouble Dutch.\u201d",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Since settlers from other areas of the world could not understand the songs, they labeled the activity \u201cDouble Dutch.\u201d. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.8",
+      "mwe": "double dutch",
+      "context": "At 6,400gns, Auldhouseburn sold another by the same sire, and again in lamb to Double Dutch, to Northern Irish buyer, J. Cubbitt of Ballymena.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: At 6,400gns, Auldhouseburn sold another by the same sire, and again in lamb to Double Dutch, to Northern Irish buyer, J. Cubbitt of Ballymena.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.168.9",
+      "mwe": "double dutch",
+      "context": "Double Dutch hasn't committed murder in almost 20 years but Valentine's Day is coming and he feels that it's time to play cupid.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: double dutch. Context: Double Dutch hasn't committed murder in almost 20 years but Valentine's Day is coming and he feels that it's time to play cupid.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.1",
+      "mwe": "night owl",
+      "context": "The White House job was well compensated \u2014 former chief ushers say salaries run in the $200,000 range \u2014 but the days are long, particularly if the president is an early riser or a night owl; Mr. Trump was both.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: The White House job was well compensated \u2014 former chief ushers say salaries run in the $200,000 range \u2014 but the days are long, particularly if the president is an early riser or a night owl; Mr. Trump was both.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.2",
+      "mwe": "night owl",
+      "context": "I didn't have to do that very often, thank God, but when it was my turn to lay out pages, I would either have to get up before dawn to get the Sports section done (a horrible fate for a night owl like myself) or stay at the office until 2 or 3 a.m. working on the next day's Sports section.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: I didn't have to do that very often, thank God, but when it was my turn to lay out pages, I would either have to get up before dawn to get the Sports section done (a horrible fate for a night owl like myself) or stay at the office until 2 or 3 a.m. working on the next day's Sports section.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.3",
+      "mwe": "night owl",
+      "context": "Bonus features such as achievements and a dark mode for the night owl mobile gamers are also included should you need them.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Bonus features such as achievements and a dark mode for the night owl mobile gamers are also included should you need them.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.4",
+      "mwe": "night owl",
+      "context": "The researchers said experience shows \"night owl\" patients with depression are less likely to recover and are more likely to commit suicide.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: The researchers said experience shows \"night owl\" patients with depression are less likely to recover and are more likely to commit suicide.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.5",
+      "mwe": "night owl",
+      "context": "They looked at nine \"early birds\" and nine \"night owls,\" who were classified as such based on a questionnaire.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: They looked at nine \"early birds\" and nine \"night owls,\" who were classified as such based on a questionnaire.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.6",
+      "mwe": "night owl",
+      "context": "Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Experts say a spectrum of natural sleeping and waking rhythms exists, ranging from extreme morning people to extreme \"night owls.\". Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.7",
+      "mwe": "night owl",
+      "context": "Whether you're a night owl or early bird, though, try to make sure you're not diving right onto your phone.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Whether you're a night owl or early bird, though, try to make sure you're not diving right onto your phone.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.8",
+      "mwe": "night owl",
+      "context": "A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: A new study examines how morning people compare with night owls on a strength test and looks at what other physiological processes may contribute to their performance.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.9",
+      "mwe": "night owl",
+      "context": "It's very difficult for a night owl to become a morning person, Collop said.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: It's very difficult for a night owl to become a morning person, Collop said.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.10",
+      "mwe": "night owl",
+      "context": "Their biological clocks shifted into \u201cnight owl\u201d gear, and their activity and homework demands rose, just as my husband and I sunk into middle age.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Their biological clocks shifted into \u201cnight owl\u201d gear, and their activity and homework demands rose, just as my husband and I sunk into middle age.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.11",
+      "mwe": "night owl",
+      "context": "He has always been a night owl and I have always been an early morning person.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: He has always been a night owl and I have always been an early morning person.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.12",
+      "mwe": "night owl",
+      "context": "Ben Salmon is a committed night owl with an undying devotion to discovering new music.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Ben Salmon is a committed night owl with an undying devotion to discovering new music.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.13",
+      "mwe": "night owl",
+      "context": "Samaha\u2019s most interesting occurrence for the year was running his first trail race, the Night Owl 9K in July, where he tripped over a large root, fell hard, and unknowingly had his bib number ripped off his shorts.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Samaha\u2019s most interesting occurrence for the year was running his first trail race, the Night Owl 9K in July, where he tripped over a large root, fell hard, and unknowingly had his bib number ripped off his shorts.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.14",
+      "mwe": "night owl",
+      "context": "Its Night Owl scheme will be featured in two of the three races with Hooters as the primary sponsor (Indianapolis Road Course and he Bristol Night Race).",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Its Night Owl scheme will be featured in two of the three races with Hooters as the primary sponsor (Indianapolis Road Course and he Bristol Night Race).. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.15",
+      "mwe": "night owl",
+      "context": "The Night Owl system is a good option for small retail or service businesses.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: The Night Owl system is a good option for small retail or service businesses.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.16",
+      "mwe": "night owl",
+      "context": "Andrew Gonzalez, owner, Night Owl Cookies: \"Nobody believed in me except for Deco Drive.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Andrew Gonzalez, owner, Night Owl Cookies: \"Nobody believed in me except for Deco Drive.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.17",
+      "mwe": "night owl",
+      "context": "Thefts of catalytic converters and tools from work vans will also come under the Operation Night Owl umbrella as well as overnight rural criminality, police said.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Thefts of catalytic converters and tools from work vans will also come under the Operation Night Owl umbrella as well as overnight rural criminality, police said.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.18",
+      "mwe": "night owl",
+      "context": "In addition, the Lafayette Transit System office will be closed Monday, and there will be no Daytime, Night Owl or Para-transit bus service Monday.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: In addition, the Lafayette Transit System office will be closed Monday, and there will be no Daytime, Night Owl or Para-transit bus service Monday.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.124.19",
+      "mwe": "night owl",
+      "context": "Sunshine Housekeeping/Night Owl Commercial Cleaning Service",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: night owl. Context: Sunshine Housekeeping/Night Owl Commercial Cleaning Service. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.1",
+      "mwe": "blood bath",
+      "context": "Second, it ties the working class to fronts formed on bourgeois programs, weakens and politically disarms it, and creates the opportunity for the class enemy to drown the working class and the poor peasants in a blood bath.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Second, it ties the working class to fronts formed on bourgeois programs, weakens and politically disarms it, and creates the opportunity for the class enemy to drown the working class and the poor peasants in a blood bath.\u201d. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.2",
+      "mwe": "blood bath",
+      "context": "Mojo Horne turned Brendan Seguin into a blood bath as he dropped countless elbows onto Seguins face while mainintaining a dominating mounted position Seguin simply couldn't get out of and kept hold of his 185lb Pro Title.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Mojo Horne turned Brendan Seguin into a blood bath as he dropped countless elbows onto Seguins face while mainintaining a dominating mounted position Seguin simply couldn't get out of and kept hold of his 185lb Pro Title.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.3",
+      "mwe": "blood bath",
+      "context": "The US embassy will remain in Jerusalem, as this act was the implementation of a law passed by Congress in 1995, despite wild predictions of a \u201cblood bath\u201d if a move took place.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: The US embassy will remain in Jerusalem, as this act was the implementation of a law passed by Congress in 1995, despite wild predictions of a \u201cblood bath\u201d if a move took place.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.4",
+      "mwe": "blood bath",
+      "context": "It is not because these media outlets don't know the truth, it is because they want a blood bath in Ethiopia by garnering support for the TPLF.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: It is not because these media outlets don't know the truth, it is because they want a blood bath in Ethiopia by garnering support for the TPLF.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.5",
+      "mwe": "blood bath",
+      "context": "Death Valley could well have had its own blood bath, had the officers provided the opportunity.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Death Valley could well have had its own blood bath, had the officers provided the opportunity.\u201d. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.6",
+      "mwe": "blood bath",
+      "context": "No one in Egypt wants a blood bath or purges that may unjustly injure or dispossess the innocent.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: No one in Egypt wants a blood bath or purges that may unjustly injure or dispossess the innocent.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.7",
+      "mwe": "blood bath",
+      "context": "There are countless videos of people reacting to the blood bath that was the Red Wedding, but here's a nice compilation to get you started.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: There are countless videos of people reacting to the blood bath that was the Red Wedding, but here's a nice compilation to get you started.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.8",
+      "mwe": "blood bath",
+      "context": "Sick and tired of riots and blood bath almost every month , Delhi, Bangalore and now again Delhi #RedFort,\" the actress wrote in a separate tweet.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Sick and tired of riots and blood bath almost every month , Delhi, Bangalore and now again Delhi #RedFort,\" the actress wrote in a separate tweet.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.9",
+      "mwe": "blood bath",
+      "context": "She captioned her video on Twitter, \u201cSick and tired of riots and blood bath almost every month, Delhi, Bangalore and now again Delhi.\u201d",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: She captioned her video on Twitter, \u201cSick and tired of riots and blood bath almost every month, Delhi, Bangalore and now again Delhi.\u201d. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.10",
+      "mwe": "blood bath",
+      "context": "Make your way back to the stronghold, again either leaving a blood bath in your path or sneak back to the stronghold.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Make your way back to the stronghold, again either leaving a blood bath in your path or sneak back to the stronghold.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.11",
+      "mwe": "blood bath",
+      "context": "Davies said they found \"A woman with no shoes on, blood all over, one eye was completely shut, hair missing, just a blood bath.\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Davies said they found \"A woman with no shoes on, blood all over, one eye was completely shut, hair missing, just a blood bath.\". Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.12",
+      "mwe": "blood bath",
+      "context": "But when he ropes her into one of his criminal schemes, she finds herself in the midst of a brutal blood bath, willing to step in and save her man's life\u2026by any means necessary.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: But when he ropes her into one of his criminal schemes, she finds herself in the midst of a brutal blood bath, willing to step in and save her man's life\u2026by any means necessary.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.13",
+      "mwe": "blood bath",
+      "context": "To avoid a blood bath, prison officials ordered the gate to be opened.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: To avoid a blood bath, prison officials ordered the gate to be opened.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.14",
+      "mwe": "blood bath",
+      "context": "The Honduran Catholic Church called on all parties to avoid a \"blood bath\".",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: The Honduran Catholic Church called on all parties to avoid a \"blood bath\".. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.15",
+      "mwe": "blood bath",
+      "context": "Take the challenge and come out victorious from a blood bath with ferocious beasts!",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Take the challenge and come out victorious from a blood bath with ferocious beasts!. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.16",
+      "mwe": "blood bath",
+      "context": "If the rioters were Black it'd be a blood bath.\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: If the rioters were Black it'd be a blood bath.\". Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.17",
+      "mwe": "blood bath",
+      "context": "It's going to be a blood bath.\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: It's going to be a blood bath.\". Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.18",
+      "mwe": "blood bath",
+      "context": "We didn\u2019t go through the blood bath last week for nothing, keep it up boys!!\"",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: We didn\u2019t go through the blood bath last week for nothing, keep it up boys!!\". Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.237.19",
+      "mwe": "blood bath",
+      "context": "Deborah Loomis is an actress, known for Hercules in New York (1970), Foreplay (1975) and Blood Bath (1976).",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: blood bath. Context: Deborah Loomis is an actress, known for Hercules in New York (1970), Foreplay (1975) and Blood Bath (1976).. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.1",
+      "mwe": "fresh water",
+      "context": "For January 2021, the following Ohio communities are receiving funding from OWDA\u2019s Fresh Water Loan Program:",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: For January 2021, the following Ohio communities are receiving funding from OWDA\u2019s Fresh Water Loan Program:. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.2",
+      "mwe": "fresh water",
+      "context": "They propose that this region was filled with fresh water between 70,000\u201362,000 years ago and approximately 150,000\u2013131,000 years ago, and that these changes occurred over relatively short periods of time.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: They propose that this region was filled with fresh water between 70,000\u201362,000 years ago and approximately 150,000\u2013131,000 years ago, and that these changes occurred over relatively short periods of time.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.3",
+      "mwe": "fresh water",
+      "context": "Fresh water is less dense than salt water, and so in regions where an excess of fresh water has accumulated we expect a localized rise in sea level,\" says Craig Rye, an oceanography researcher at of the University of Southampton in the UK, who, with colleagues, has published the findings in Nature Geoscience.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Fresh water is less dense than salt water, and so in regions where an excess of fresh water has accumulated we expect a localized rise in sea level,\" says Craig Rye, an oceanography researcher at of the University of Southampton in the UK, who, with colleagues, has published the findings in Nature Geoscience.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.4",
+      "mwe": "fresh water",
+      "context": "Due to the lack of adequate reporting requirements, it\u2019s virtually impossible to determine at this time exactly how much fresh water is used in hydraulic fracturing today.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Due to the lack of adequate reporting requirements, it\u2019s virtually impossible to determine at this time exactly how much fresh water is used in hydraulic fracturing today.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.5",
+      "mwe": "fresh water",
+      "context": "The review warned of waning biodiversity within Earth's soil, which provides 65 percent of the planet's fresh water and 99 percent of humans' calorific intake.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: The review warned of waning biodiversity within Earth's soil, which provides 65 percent of the planet's fresh water and 99 percent of humans' calorific intake.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.6",
+      "mwe": "fresh water",
+      "context": "The fresh water would be pumped from the lake via a pipeline to a proposed headwall at the coast road where another pipeline would carry the fresh water to tarpaulins which would be towed by boat to the sites where the fish would be treated.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: The fresh water would be pumped from the lake via a pipeline to a proposed headwall at the coast road where another pipeline would carry the fresh water to tarpaulins which would be towed by boat to the sites where the fish would be treated.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.7",
+      "mwe": "fresh water",
+      "context": "Oil and gas companies industrywide have made great strides in recent years to replace the use of fresh water with a combination of recycled and produced water for hydraulic fracturing, the main use of fresh water by the industry.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Oil and gas companies industrywide have made great strides in recent years to replace the use of fresh water with a combination of recycled and produced water for hydraulic fracturing, the main use of fresh water by the industry.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.8",
+      "mwe": "fresh water",
+      "context": "Eels in the Susquehanna River help transport fresh water mussels that act as small filtration devices, combing out toxins from the water.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Eels in the Susquehanna River help transport fresh water mussels that act as small filtration devices, combing out toxins from the water.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.9",
+      "mwe": "fresh water",
+      "context": "Ursa called for drilling within 900 feet of the Colorado River, 600 feet from the PUD\u2019s fresh water supply, and 500 feet from homes.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Ursa called for drilling within 900 feet of the Colorado River, 600 feet from the PUD\u2019s fresh water supply, and 500 feet from homes.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.10",
+      "mwe": "fresh water",
+      "context": "A cubic meter of fresh water entering the ocean will release as much energy as a cubic meter of water falling 270 meters.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: A cubic meter of fresh water entering the ocean will release as much energy as a cubic meter of water falling 270 meters.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.11",
+      "mwe": "fresh water",
+      "context": "Egypt views the Grand Ethiopian Renaissance Dam as a major threat to its fresh water supplies, more than 90% of which come from the Nile.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Egypt views the Grand Ethiopian Renaissance Dam as a major threat to its fresh water supplies, more than 90% of which come from the Nile.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.12",
+      "mwe": "fresh water",
+      "context": "This means they can be submerged in up to 3 feet (1 meter) of fresh water for up to 30 minutes.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: This means they can be submerged in up to 3 feet (1 meter) of fresh water for up to 30 minutes.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.13",
+      "mwe": "fresh water",
+      "context": "For now, the stone face sits in a tank of fresh water, denuded of seaweed and cleansed of salt.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: For now, the stone face sits in a tank of fresh water, denuded of seaweed and cleansed of salt.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.14",
+      "mwe": "fresh water",
+      "context": "In that case, he adds, priorities would have to be clearly established \u2014 for example, there should always be enough fresh water for cooking or showering, but not necessarily for watering a private garden.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: In that case, he adds, priorities would have to be clearly established \u2014 for example, there should always be enough fresh water for cooking or showering, but not necessarily for watering a private garden.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.15",
+      "mwe": "fresh water",
+      "context": "In addition to food, fresh water is also critical for bird health.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: In addition to food, fresh water is also critical for bird health.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.16",
+      "mwe": "fresh water",
+      "context": "They come out with rich stories but they also start to develop a voice for advocacy for indigenous people, and for our public lands, and fresh water.\"",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: They come out with rich stories but they also start to develop a voice for advocacy for indigenous people, and for our public lands, and fresh water.\". Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.17",
+      "mwe": "fresh water",
+      "context": "Michigan has a lot of fresh water lakes.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Michigan has a lot of fresh water lakes.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.18",
+      "mwe": "fresh water",
+      "context": "In layperson's terms, he created carbon eating concrete while reducing the demand for fresh water.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: In layperson's terms, he created carbon eating concrete while reducing the demand for fresh water.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.19",
+      "mwe": "fresh water",
+      "context": "Having the clear water and sandy beaches, so many fresh water lakes, is pretty cool.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Having the clear water and sandy beaches, so many fresh water lakes, is pretty cool.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.20",
+      "mwe": "fresh water",
+      "context": "Researchers from the Alfred Wegener Institute and MARUM have now published new findings about the past of the Arctic Ocean: Since the last 150,000 years, it is believed to have been covered at least twice by ice shelves more than 900 meters thick and to have been completely filled with fresh water during the last ice age.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Researchers from the Alfred Wegener Institute and MARUM have now published new findings about the past of the Arctic Ocean: Since the last 150,000 years, it is believed to have been covered at least twice by ice shelves more than 900 meters thick and to have been completely filled with fresh water during the last ice age.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.21",
+      "mwe": "fresh water",
+      "context": "A prototype device that feeds an LCD screen when the electrodes go from salt to fresh water and vice versa.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: A prototype device that feeds an LCD screen when the electrodes go from salt to fresh water and vice versa.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.22",
+      "mwe": "fresh water",
+      "context": "We aim to provide sustainable fresh water supplies to coastal areas across Europe by trialling schemes, such as this one in Felixstowe.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: We aim to provide sustainable fresh water supplies to coastal areas across Europe by trialling schemes, such as this one in Felixstowe.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.23",
+      "mwe": "fresh water",
+      "context": "In December 2020, New Mexico Commissioner of Public Lands, Stephanie Garcia Richard, announced plans to halt the commercial sale of fresh water from state trust lands for oil and gas development.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: In December 2020, New Mexico Commissioner of Public Lands, Stephanie Garcia Richard, announced plans to halt the commercial sale of fresh water from state trust lands for oil and gas development.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.24",
+      "mwe": "fresh water",
+      "context": "The production of hydrogen right now requires fresh water, but if it could be done with salt water, production would be exponentially easier.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: The production of hydrogen right now requires fresh water, but if it could be done with salt water, production would be exponentially easier.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.25",
+      "mwe": "fresh water",
+      "context": "After the water is gone, you should flush the system with fresh water to remove any dirt, algae, grime, or salt that is still present.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: After the water is gone, you should flush the system with fresh water to remove any dirt, algae, grime, or salt that is still present.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.26",
+      "mwe": "fresh water",
+      "context": "Instead, he discovered that, in the lab at least, lightning-like discharges are brighter over salt water than over fresh water or soil.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Instead, he discovered that, in the lab at least, lightning-like discharges are brighter over salt water than over fresh water or soil.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.27",
+      "mwe": "fresh water",
+      "context": "The Nature Conservancy is working on multiple fronts to protect Georgia\u2019s fresh water and ensure the availability of clean water for people and nature.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: The Nature Conservancy is working on multiple fronts to protect Georgia\u2019s fresh water and ensure the availability of clean water for people and nature.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.28",
+      "mwe": "fresh water",
+      "context": "Using guidance from tea experts, I poured fresh water into the kettle (never reuse already boiled water, they say) and brought it to a boil.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Using guidance from tea experts, I poured fresh water into the kettle (never reuse already boiled water, they say) and brought it to a boil.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.29",
+      "mwe": "fresh water",
+      "context": "Then top it off daily with more fresh water at least every other day.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: Then top it off daily with more fresh water at least every other day.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.30",
+      "mwe": "fresh water",
+      "context": "A rain barrel is an easy way to collect a consistent supply of clean, fresh water for outdoor use to water plants, to wash your car, or to top a swimming pool, all for free.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: A rain barrel is an easy way to collect a consistent supply of clean, fresh water for outdoor use to water plants, to wash your car, or to top a swimming pool, all for free.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.96.31",
+      "mwe": "fresh water",
+      "context": "The solvAQUA proprietary process is an effective solution to wastewater management - whether it is water for industrial use, agriculture, and community infrastructure; or it can be for clean, fresh water for reuse.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fresh water. Context: The solvAQUA proprietary process is an effective solution to wastewater management - whether it is water for industrial use, agriculture, and community infrastructure; or it can be for clean, fresh water for reuse.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.1",
+      "mwe": "fine line",
+      "context": "But all the little things that you do on a daily basis, all the work that you put in, is building towards getting back to that stage and understanding\u2014you're living in reality so you know unless you're playing quarterback for the Tampa Bay Bucs right now, there's a fine line between when you're at your peak and when you need to really get the most out of what you got on the court.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: But all the little things that you do on a daily basis, all the work that you put in, is building towards getting back to that stage and understanding\u2014you're living in reality so you know unless you're playing quarterback for the Tampa Bay Bucs right now, there's a fine line between when you're at your peak and when you need to really get the most out of what you got on the court.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.2",
+      "mwe": "fine line",
+      "context": "It\u2019s a fine line for a rep knowing when to approach a player about a switch,\u201d said Jacob Davidson, PGA Tour rep for Callaway.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: It\u2019s a fine line for a rep knowing when to approach a player about a switch,\u201d said Jacob Davidson, PGA Tour rep for Callaway.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.3",
+      "mwe": "fine line",
+      "context": "There\u2019s a fine line between Rahm Emanuel\u2019s exhortation to make sure a crisis \u201cnever goes to waste,\u201d and turning a health crisis into a national education emergency, and using children as pawns in a political struggle.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: There\u2019s a fine line between Rahm Emanuel\u2019s exhortation to make sure a crisis \u201cnever goes to waste,\u201d and turning a health crisis into a national education emergency, and using children as pawns in a political struggle.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.4",
+      "mwe": "fine line",
+      "context": "But it\u2019s a fine line isn\u2019t it, between being grateful and aware of our privilege here, and being complacent.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: But it\u2019s a fine line isn\u2019t it, between being grateful and aware of our privilege here, and being complacent.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.5",
+      "mwe": "fine line",
+      "context": "As a smaller runner, I have found that there is a fine line between cushioned trainers feeling supportive and feeling overbuilt; the Cumulus 22 walks that line well.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: As a smaller runner, I have found that there is a fine line between cushioned trainers feeling supportive and feeling overbuilt; the Cumulus 22 walks that line well.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.6",
+      "mwe": "fine line",
+      "context": "As we head towards the deadline for taking advantage of the stamp duty holiday, lenders are navigating a fine line between the need for volume and market share versus risk appetite and service.",
+      "gold": "l",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: As we head towards the deadline for taking advantage of the stamp duty holiday, lenders are navigating a fine line between the need for volume and market share versus risk appetite and service.. Only return one letter (i or l).",
+      "raw": "i",
+      "pred": "i",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.7",
+      "mwe": "fine line",
+      "context": "The event is a collaborative effort of the Fine Line Creative Arts Center, the St. Charles Arts Council and Water Street Studios and was created in 2018 with the mission of promoting arts and culture in the Fox River Valley.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: The event is a collaborative effort of the Fine Line Creative Arts Center, the St. Charles Arts Council and Water Street Studios and was created in 2018 with the mission of promoting arts and culture in the Fox River Valley.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.8",
+      "mwe": "fine line",
+      "context": "Fine Line Homes, a nearly 50-year-old, family-owned company based in Harrisburg, Pennsylvania, has established an office  at 8075 North Point Boulevard, the company\u2019s only office outside of its home state.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Fine Line Homes, a nearly 50-year-old, family-owned company based in Harrisburg, Pennsylvania, has established an office  at 8075 North Point Boulevard, the company\u2019s only office outside of its home state.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.9",
+      "mwe": "fine line",
+      "context": "The creation is made to resemble the father-of-one\u2019s new album artwork for \u2018Nobody Is Listening\u2019, but in the style of Harry\u2019s \u2018Fine Line\u2019.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: The creation is made to resemble the father-of-one\u2019s new album artwork for \u2018Nobody Is Listening\u2019, but in the style of Harry\u2019s \u2018Fine Line\u2019.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.10",
+      "mwe": "fine line",
+      "context": "Fine Line received generally positive reviews from music critics, particularly towards its production and stylistic influences.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Fine Line received generally positive reviews from music critics, particularly towards its production and stylistic influences.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.11",
+      "mwe": "fine line",
+      "context": "Fine Line also achieved the largest sales week from a British male artist since Nielsen SoundScan began, and made him the first UK male artist to debut at number one with first two albums.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Fine Line also achieved the largest sales week from a British male artist since Nielsen SoundScan began, and made him the first UK male artist to debut at number one with first two albums.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.12",
+      "mwe": "fine line",
+      "context": "Retinol body cream can help improve the evenness of the skin's texture and soften the skin while also reducing the appearance of fine line,\" says Petrillo.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Retinol body cream can help improve the evenness of the skin's texture and soften the skin while also reducing the appearance of fine line,\" says Petrillo.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.13",
+      "mwe": "fine line",
+      "context": "That is having really fine line drawings as final results.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: That is having really fine line drawings as final results.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.14",
+      "mwe": "fine line",
+      "context": "Light pressure will result in a fine line, whilst pressing down harder will create a thicker line.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Light pressure will result in a fine line, whilst pressing down harder will create a thicker line.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.15",
+      "mwe": "fine line",
+      "context": "She sets her work apart by working mostly in black and grey as she retains the subtle nature through fine line work and dotwork shading.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: She sets her work apart by working mostly in black and grey as she retains the subtle nature through fine line work and dotwork shading.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.16",
+      "mwe": "fine line",
+      "context": "And while her tattoo technique is popular among micro tattoos, Karry mostly does larger pieces that aren't as intimidating as other bolder styles due to her signature fine line tattooing.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: And while her tattoo technique is popular among micro tattoos, Karry mostly does larger pieces that aren't as intimidating as other bolder styles due to her signature fine line tattooing.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.17",
+      "mwe": "fine line",
+      "context": "\u201cGoodtime Charlie\u2019s Tattooland\u201d was the first commercial tattoo shop that was solely dedicated to the first new style of tattooing since the electric tattoo gun was invented \u2013 single needle fine line black and grey.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: \u201cGoodtime Charlie\u2019s Tattooland\u201d was the first commercial tattoo shop that was solely dedicated to the first new style of tattooing since the electric tattoo gun was invented \u2013 single needle fine line black and grey.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.35.18",
+      "mwe": "fine line",
+      "context": "Recently, fine line tattoos have been increasing in popularity among residents of Toronto, Markham, Mississauga and Kitsilano.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fine line. Context: Recently, fine line tattoos have been increasing in popularity among residents of Toronto, Markham, Mississauga and Kitsilano.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.39.1",
+      "mwe": "fall guy",
+      "context": "The Fall Guy can\u2019t seem to stop getting in trouble, whether it be tackling the Christmas tree for its crown or chasing the family dog\u2019s tail.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fall guy. Context: The Fall Guy can\u2019t seem to stop getting in trouble, whether it be tackling the Christmas tree for its crown or chasing the family dog\u2019s tail.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.39.2",
+      "mwe": "fall guy",
+      "context": "The Fall Guy was full of manly macho bravado, right from the iconic opening lyrics, where Colt gets into full country cowboy mode and laments his status as a Hollywood stuntman.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fall guy. Context: The Fall Guy was full of manly macho bravado, right from the iconic opening lyrics, where Colt gets into full country cowboy mode and laments his status as a Hollywood stuntman.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.39.3",
+      "mwe": "fall guy",
+      "context": "I'll admit nostalgia plays a huge part in my fondness for The Fall Guy.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fall guy. Context: I'll admit nostalgia plays a huge part in my fondness for The Fall Guy.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    },
+    {
+      "id": "train_zero_shot.EN.39.4",
+      "mwe": "fall guy",
+      "context": "\"The Fall Guy\" was a guy's show, plain and simple.",
+      "gold": "i",
+      "prompt": "Disambiguate whether the given expression is used idiomatically or literally in the given context, returning 'i' if the expression is being used idiomatically or 'l' if literally. Expression: fall guy. Context: \"The Fall Guy\" was a guy's show, plain and simple.. Only return one letter (i or l).",
+      "raw": "l",
+      "pred": "l",
+      "finish_reason": "end_turn"
+    }
+  ],
+  "language": "EN",
+  "provider": "enmaas"
+}

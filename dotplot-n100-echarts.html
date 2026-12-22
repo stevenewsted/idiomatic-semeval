@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Size vs F1 — SemEval Task 2A (n=100) · corrected</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="bg-zinc-50 text-zinc-900 antialiased" style="font-family:Inter,system-ui">
+<div class="max-w-[960px] mx-auto px-6 py-8">
+  <p class="text-xs tracking-widest uppercase text-zinc-400 font-medium">SemEval 2022 Task 2A · EN · train · n=100 · macro F1</p>
+  <h1 class="text-2xl font-bold tracking-tight mt-2">Model size (active params) vs macro F1</h1>
+  <p class="text-sm text-zinc-500 mt-1.5 leading-relaxed">Six fine-tuned encoders (14M–184M dense) vs LLMs (1.2B–549B). MoE plotted at <b class="text-zinc-700">active</b> params; hollow marker shows total. Anthropic sizes are throughput-derived estimates (<span class="text-sky-600">*</span>). Log scale.</p>
+
+  <div class="mt-6 bg-white border border-zinc-200 rounded-xl p-4 md:p-6">
+    <div id="chart" style="width:100%;height:440px"></div>
+    <div class="flex flex-wrap gap-3 mt-3 text-xs text-zinc-500">
+      <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-indigo-600"></span> encoder (fine-tuned)</span>
+      <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-zinc-700"></span> dense LLM</span>
+      <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-500"></span> MoE active <span class="w-2 h-2 rounded-full bg-amber-500/30 border border-amber-500"></span> MoE total</span>
+      <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-sky-500"></span> Anthropic est.*</span>
+    </div>
+  </div>
+
+  <div class="mt-8">
+    <h2 class="text-xs tracking-widest uppercase text-zinc-400 font-medium">Full results (n=100)</h2>
+    <div class="overflow-x-auto mt-3 border-t border-zinc-900">
+      <table class="w-full text-sm">
+        <thead class="text-xs text-zinc-500"><tr class="border-b border-zinc-200">
+          <th class="text-left font-medium py-2.5">Model</th><th class="text-right font-medium py-2.5">Active</th><th class="text-right font-medium py-2.5">Total</th><th class="text-right font-medium py-2.5 pr-1">F1</th>
+        </tr></thead>
+        <tbody style="font-family:'IBM Plex Mono',monospace" class="text-[13px] divide-y divide-zinc-100">
+          <tr><td class="py-2 font-medium">ModernBERT-base</td><td class="text-right">149M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1 font-semibold">1.000</td></tr>
+          <tr><td class="py-2 font-medium">roberta-base</td><td class="text-right">125M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1 font-semibold">0.990</td></tr>
+          <tr><td class="py-2 font-medium">deberta-v3-base</td><td class="text-right">184M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1 font-semibold">0.990</td></tr>
+          <tr><td class="py-2 font-medium">electra-base</td><td class="text-right">110M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1">0.979</td></tr>
+          <tr><td class="py-2 font-medium">distilbert</td><td class="text-right">66M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1">0.969</td></tr>
+          <tr><td class="py-2 font-medium">electra-small</td><td class="text-right">14M</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1">0.847</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">llama-3.2-1b</td><td class="text-right">1.2B</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1">0.286</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">qwen3-coder-30b</td><td class="text-right">3.3B</td><td class="text-right text-zinc-500">30B</td><td class="text-right pr-1">0.180</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">ornith-1.5-35b-a3b</td><td class="text-right">3.5B</td><td class="text-right text-zinc-500">35B</td><td class="text-right pr-1 text-zinc-400">—¹</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">GLM-5.3</td><td class="text-right">40B</td><td class="text-right text-zinc-500">744B</td><td class="text-right pr-1">0.120</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">Muse Spark</td><td class="text-right">42B</td><td class="text-right text-zinc-500">816B</td><td class="text-right pr-1">0.058</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">haiku-4.5 *</td><td class="text-right">~21B</td><td class="text-right text-zinc-500">~1T?</td><td class="text-right pr-1">0.120</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">sonnet-5/4-6 *</td><td class="text-right">~80B</td><td class="text-right text-zinc-500">~1–2T?</td><td class="text-right pr-1">0.090</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">opus-4-6/4-8 *</td><td class="text-right">~100B</td><td class="text-right text-zinc-500">~1–2T?</td><td class="text-right pr-1">0.063</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">opus-5/5-5 *</td><td class="text-right">~140B</td><td class="text-right text-zinc-500">~1.5–3T?</td><td class="text-right pr-1">0.048</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">Inkling-2-Small</td><td class="text-right">549B</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1 text-zinc-400">—¹</td></tr>
+          <tr class="bg-zinc-50/60"><td class="py-2">qwen-3-8-27b</td><td class="text-right">27B</td><td class="text-right text-zinc-400">—</td><td class="text-right pr-1">0.000</td></tr>
+        </tbody>
+      </table>
+      <p class="text-xs text-zinc-400 mt-2">* Anthropic active-param estimates via Google Vertex throughput (TPS → bandwidth → params, FP8). See notes. ¹ No n=100 eval yet. — = dense.</p>
+    </div>
+    <div class="mt-4 text-xs text-zinc-500 leading-relaxed border-t border-zinc-100 pt-4">
+      <p><b class="text-zinc-700">Size sources.</b> Encoders: HuggingFace model cards. Llama: 1.24B/3.21B. Qwen3-Coder 3.3B/30.5B, Ornith 3.5B/35B (A3B), GLM-5.3 40B/744B, Muse Spark 42B/816B from model cards. Inkling 549B (user estimate). Anthropic via <a class="underline" href="https://unexcitedneurons.substack.com/p/estimating-the-size-of-claude-opus">unexcitedneurons Mar 2026</a>: Opus 4.6 ~93–105B active (43 TPS), Sonnet 4.6 ~78–88B (51 TPS), Haiku ~21B as conservative proxy. Totals speculative (~1–3T MoE).</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const enc=[{name:"electra-small",x:0.014,y:0.847},{name:"distilbert",x:0.066,y:0.969},{name:"electra-base",x:0.11,y:0.979},{name:"roberta-base",x:0.125,y:0.99},{name:"ModernBERT",x:0.149,y:1.0},{name:"deberta-v3",x:0.184,y:0.99}];
+const dense=[{name:"llama-3.2-1b",x:1.24,y:0.286},{name:"qwen-27b",x:27,y:0.0}];
+const moe=[{name:"qwen3-coder-30b",x:3.3,y:0.18,total:30.5},{name:"GLM-5.3",x:40,y:0.12,total:744},{name:"Muse Spark",x:42,y:0.058,total:816}];
+const anthropic=[{name:"haiku-4-5*",x:21,y:0.12},{name:"sonnet-4-6*",x:80,y:0.089},{name:"sonnet-5*",x:82,y:0.09},{name:"opus-4-6*",x:100,y:0.069},{name:"opus-4-8*",x:102,y:0.057},{name:"opus-5*",x:140,y:0.048}];
+const inkling=[{name:"Inkling-2-Small",x:549,y:null,total:549}];
+const chart=echarts.init(document.getElementById('chart'));
+chart.setOption({
+  backgroundColor:"transparent", grid:{left:56,right:18,top:12,bottom:44},
+  tooltip:{
+    trigger:"item", backgroundColor:"rgba(24,24,27,0.95)", borderColor:"transparent", borderRadius:10, padding:[8,10],
+    textStyle:{color:"#fff",fontFamily:"Inter",fontSize:12},
+    formatter:(p)=>{const d=p.data;const extra=d.total?`<div style="color:#a1a1aa;font-size:11px">active ${d.x}B · total ${d.total}B</div>`:`<div style="color:#a1a1aa;font-size:11px">${d.x}B</div>`;return `<div style="font-weight:600">${d.name}</div>${extra}<div>F1 ${d.y!=null?d.y.toFixed(3):"—"}</div>`;}
+  },
+  xAxis:{type:"log",name:"Active parameters (log scale)",nameLocation:"middle",nameGap:30,nameTextStyle:{color:"#71717a",fontSize:11,fontFamily:"Inter"},min:0.01,max:700,axisLabel:{color:"#71717a",fontFamily:"IBM Plex Mono",fontSize:10,formatter:(v)=>v>=1?v+"B":(v*1000).toFixed(0)+"M"},axisLine:{lineStyle:{color:"#e4e4e7"}},splitLine:{lineStyle:{color:"#f4f4f5"}}},
+  yAxis:{type:"value",name:"Macro F1 (n=100)",nameLocation:"middle",nameGap:36,nameTextStyle:{color:"#71717a",fontSize:11,fontFamily:"Inter"},min:0,max:1.05,interval:0.2,axisLabel:{color:"#71717a",fontFamily:"IBM Plex Mono",fontSize:10,formatter:(v)=>v.toFixed(1)},splitLine:{lineStyle:{color:"#f4f4f5"}}},
+  series:[
+    {name:"encoder",type:"scatter",symbolSize:(v)=>v[1]>=0.99?13:11,itemStyle:{color:"#4f46e5",borderColor:"#fff",borderWidth:2,shadowColor:"rgba(79,70,229,0.25)",shadowBlur:8},data:enc.map(d=>({value:[d.x,d.y],name:d.name,x:d.x,y:d.y})),label:{show:true,formatter:(p)=>p.data.name,position:"top",distance:7,color:"#4f46e5",fontFamily:"Inter",fontSize:9,fontWeight:600,backgroundColor:"rgba(255,255,255,0.92)",borderRadius:5,padding:[2,5],borderColor:"rgba(79,70,229,0.12)",borderWidth:1}},
+    {name:"dense",type:"scatter",symbolSize:8,itemStyle:{color:"#52525b",borderColor:"#fff",borderWidth:1.5},data:dense.filter(d=>d.y!=null).map(d=>({value:[d.x,d.y],name:d.name,x:d.x,y:d.y}))},
+    {name:"MoE active",type:"scatter",symbolSize:8,itemStyle:{color:"#d97706",borderColor:"#fff",borderWidth:1.5},data:moe.filter(d=>d.y!=null).map(d=>({value:[d.x,d.y],name:d.name,x:d.x,y:d.y,total:d.total}))},
+    {name:"MoE total",type:"scatter",symbolSize:5,itemStyle:{color:"rgba(217,119,6,0.35)",borderColor:"#d97706",borderWidth:1},data:moe.filter(d=>d.y!=null).map(d=>({value:[d.total,d.y],name:d.name+" (total)",x:d.total,y:d.y,total:d.total}))},
+    {name:"Anthropic est.",type:"scatter",symbolSize:7,itemStyle:{color:"#0ea5e9",borderColor:"#fff",borderWidth:1.5,opacity:0.9},data:anthropic.map(d=>({value:[d.x,d.y],name:d.name,x:d.x,y:d.y}))},
+  ]
+});
+window.addEventListener("resize",()=>chart.resize());
+// PNG/SVG export helpers
+window._chart=chart;
+</script>
+</body></html>
