@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img">
+<title>Model size (active params) vs macro F1 — SemEval 2022 Task 2A, EN train n=100</title>
+<style>
+  text{font-family:Inter,system-ui,sans-serif}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  .axis{stroke:#e4e4e7;stroke-width:1}
+  .axis-label{fill:#71717a;font-size:10px}
+  .axis-title{fill:#52525b;font-size:11px;font-weight:600}
+  .grid{stroke:#f4f4f5;stroke-width:1}
+  .enc{fill:#4f46e5;stroke:#fff;stroke-width:1.5}
+  .llm-dense{fill:#52525b;stroke:#fff;stroke-width:1.2}
+  .moe-active{fill:#d97706;stroke:#fff;stroke-width:1.2}
+  .moe-total{fill:rgba(217,119,6,0.28);stroke:#d97706;stroke-width:1}
+  .anthro{fill:#0ea5e9;stroke:#fff;stroke-width:1.2}
+  .label-enc{fill:#4f46e5;font-size:9px;font-weight:600}
+</style>
+<!-- Plot area: 60,20 -> 820,360 ; y 60..360 -->
+<!-- X log: 0.01..700 -> 60..820 ; formula: x=60+(log10(v)-log10(0.01))/(log10(700)-log10(0.01))*760 ; denom=log10(70000)=4.845 -->
+<!-- Y linear: 0..1.05 -> 360..60 ; y=360 - F1/1.05*300 -->
+<g class="grid">
+  <line x1="60" y1="360" x2="820" y2="360"/><line x1="60" y1="302.9" x2="820" y2="302.9"/>
+  <line x1="60" y1="245.7" x2="820" y2="245.7"/><line x1="60" y1="188.6" x2="820" y2="188.6"/>
+  <line x1="60" y1="131.4" x2="820" y2="131.4"/><line x1="60" y1="74.3" x2="820" y2="74.3"/>
+</g>
+<!-- Axes -->
+<line class="axis" x1="60" y1="360" x2="820" y2="360"/><line class="axis" x1="60" y1="60" x2="60" y2="360"/>
+<!-- X ticks: 0.01, 0.1, 1, 10, 100, 700 -->
+<g class="axis-label" text-anchor="middle">
+  <text x="60" y="378">0.01B</text><text x="217" y="378">0.1B</text><text x="374" y="378">1B</text>
+  <text x="531" y="378">10B</text><text x="688" y="378">100B</text><text x="820" y="378">700B</text>
+</g>
+<g class="axis-title" text-anchor="middle"><text x="440" y="398">Active parameters (log scale)</text></g>
+<g class="axis-label" text-anchor="end">
+  <text x="54" y="364">0.0</text><text x="54" y="307">0.2</text><text x="54" y="250">0.4</text>
+  <text x="54" y="193">0.6</text><text x="54" y="136">0.8</text><text x="54" y="79">1.0</text>
+</g>
+<g transform="rotate(-90 18 210)"><text x="18" y="210" class="axis-title" text-anchor="middle">Macro F1 (n=100)</text></g>
+
+<!-- Points: encoders -->
+<!-- electra-small 0.014B F1 0.847 -> x=60+(log10(0.014)+2)/4.845*760=60+( -1.854+2)/4.845*760=60+22.9=82.9 y=360-0.847/1.05*300=118 -->
+<circle class="enc" cx="83" cy="118" r="6"/><text x="83" y="104" text-anchor="middle" class="label-enc">electra-small</text>
+<!-- distilbert 0.066B 0.969 -> x=60+( -1.18+2)/4.845*760=188.6 y=83 -->
+<circle class="enc" cx="189" cy="83" r="6"/><text x="189" y="69" text-anchor="middle" class="label-enc">distilbert</text>
+<!-- electra-base 0.11B 0.979 -> x=224 y=80 -->
+<circle class="enc" cx="224" cy="80" r="6"/><text x="224" y="66" text-anchor="middle" class="label-enc">electra-base</text>
+<!-- roberta 0.125B 0.99 -> x=232 y=77 -->
+<circle class="enc" cx="232" cy="77" r="7"/><text x="232" y="62" text-anchor="middle" class="label-enc">roberta-base</text>
+<!-- ModernBERT 0.149B 1.0 -> x=244 y=74 -->
+<circle class="enc" cx="244" cy="74" r="7"/><text x="244" y="58" text-anchor="middle" class="label-enc">ModernBERT ★</text>
+<!-- deberta 0.184B 0.99 -> x=259 y=77 -->
+<circle class="enc" cx="259" cy="77" r="6"/><text x="259" y="62" text-anchor="middle" class="label-enc">deberta-v3</text>
+
+<!-- Dense LLMs -->
+<circle class="llm-dense" cx="374" cy="278" r="5"/><!-- llama-1b 1.24B 0.286 -->
+<circle class="llm-dense" cx="688" cy="360" r="5"/><!-- qwen-27b 27B 0.0 -->
+
+<!-- MoE active -->
+<circle class="moe-active" cx="412" cy="309" r="5"/><!-- qwen3-coder 3.3B 0.18 -->
+<circle class="moe-active" cx="640" cy="326" r="5"/><!-- GLM-5.3 40B 0.12 -->
+<circle class="moe-active" cx="643" cy="343" r="5"/><!-- Muse Spark 42B 0.058 -->
+<!-- MoE total (hollow) -->
+<circle class="moe-total" cx="494" cy="309" r="4"/><!-- qwen3-coder total 30.5B -->
+<circle class="moe-total" cx="800" cy="326" r="4"/><!-- GLM total 744B -->
+<circle class="moe-total" cx="805" cy="343" r="4"/><!-- Muse total 816B -->
+
+<!-- Anthropic est. -->
+<circle class="anthro" cx="588" cy="326" r="5"/><!-- haiku ~21B 0.12 -->
+<circle class="anthro" cx="663" cy="334" r="5"/><!-- sonnet ~80B 0.09 -->
+<circle class="anthro" cx="680" cy="340" r="5"/><!-- opus ~100B 0.069 -->
+<circle class="anthro" cx="700" cy="346" r="5"/><!-- opus-5 ~140B 0.048 -->
+
+<!-- Legend -->
+<g font-size="10" fill="#52525b">
+  <circle class="enc" cx="520" cy="405" r="4"/><text x="528" y="409">encoder (fine-tuned)</text>
+  <circle class="llm-dense" cx="640" cy="405" r="4"/><text x="648" y="409">dense LLM</text>
+  <circle class="moe-active" cx="520" cy="415" r="4"/><text x="528" y="419">MoE active</text>
+  <circle class="moe-total" cx="600" cy="415" r="4"/><text x="608" y="419">MoE total</text>
+  <circle class="anthro" cx="660" cy="415" r="4"/><text x="668" y="419">Anthropic est.*</text>
+</g>
+</svg>

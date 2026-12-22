@@ -6,7 +6,9 @@ Benchmarking fine-tuned encoders vs zero-shot LLMs on idiomaticity detection (Se
 
 Fine-tuned encoders (14M–184M) dominate zero-shot LLMs (1B–549B) on binary idiomatic/literal classification. Best encoder (ModernBERT-base, 149M) hits **1.000 macro F1 on n=100**; the best LLM (Llama 3.2 1B) manages 0.29. The gap holds at n=20 and n=100. For *detection*, use a small encoder as a filter; use an LLM for the next step (*rewriting* into plain language).
 
-[Interactive chart → `dotplot-n100-echarts.html`](dotplot-n100-echarts.html) (active params on log scale, with MoE active/total and footnoted Anthropic estimates).
+![Size vs F1 (n=100)](dotplot-n100.svg)
+
+*Active params on log scale — MoE active (solid) / total (hollow); Anthropic sizes `*` are Vertex TPS estimates. [Interactive version → `dotplot-n100-echarts.html`](dotplot-n100-echarts.html).*
 
 ## Dataset
 
